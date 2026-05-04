@@ -17,9 +17,9 @@ for _p in [_HERE, os.path.join(_HERE, "agents"), os.path.join(_HERE, "db")]:
     if _p not in sys.path:
         sys.path.insert(0, _p)
 
-from agent_scraper import ScraperModel, load_alumni_csv
-from agent_data_validator import ValidatorModel
-from db_persist import persist_alumni
+from agents.agent_scraper import ScraperModel, load_alumni_csv
+from agents.agent_data_validator import ValidatorModel
+from db.db_persist import persist_alumni
 
 DATA_DIR = os.path.join(_HERE, "data")
 CSV_PATH = os.path.join(DATA_DIR, "alumni_sample.csv")
@@ -42,7 +42,7 @@ def run():
     raw_data = scraper_model.run()
 
     raw_path = os.path.join(DATA_DIR, "scraped_alumni_raw.json")
-    with open(raw_path, "w", encoding="utf-8") as f:
+    with open(raw_path, "w") as f:
         json.dump(raw_data, f, indent=2, ensure_ascii=False)
     print(f"    Raw data saved → {raw_path}")
 
@@ -54,9 +54,9 @@ def run():
     valid_path = os.path.join(DATA_DIR, "validated_alumni.json")
     invalid_path = os.path.join(DATA_DIR, "invalid_alumni.json")
 
-    with open(valid_path, "w", encoding="utf-8") as f:
+    with open(valid_path, "w") as f:
         json.dump([r["record"] for r in validator_model.valid_alumni], f, indent=2)
-    with open(invalid_path, "w", encoding="utf-8") as f:
+    with open(invalid_path, "w") as f:
         json.dump(validator_model.invalid_alumni, f, indent=2)
 
     print(f"    Valid   → {valid_path}")
