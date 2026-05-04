@@ -1,0 +1,1526 @@
+[
+  {
+    "alumni_id": 1,
+    "full_name": "Chaher Dridi",
+    "degree": "MSc AI",
+    "graduation_year": 2019,
+    "current_job_title": "Full Stack Developer",
+    "current_company": null,
+    "location": "Tunisia",
+    "skills": [
+      "JavaScript",
+      "Angular",
+      "Devops",
+      "Java",
+      "Jupyter",
+      "R",
+      "Spring Boot"
+    ],
+    "total_positions": 0,
+    "years_experience": 7,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 2,
+    "full_name": "Selim Horri",
+    "degree": "MSc Data Science",
+    "graduation_year": 2017,
+    "current_job_title": "Data Engineer",
+    "current_company": "Oodrive",
+    "location": "Tunisia",
+    "skills": [
+      "Devops",
+      "Java",
+      "R",
+      "Cloud Computing",
+      "Data Engineering"
+    ],
+    "total_positions": 0,
+    "years_experience": 9,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 3,
+    "full_name": "⚞ Asyrm ⚟",
+    "degree": "BSc Software Engineering",
+    "graduation_year": 2019,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Tunisia",
+    "skills": [
+      "Python"
+    ],
+    "total_positions": 0,
+    "years_experience": 7,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 4,
+    "full_name": "Ahmed Nouira",
+    "degree": "BSc Mathematics & CS",
+    "graduation_year": 2019,
+    "current_job_title": "Software Engineer",
+    "current_company": "Looking for a Job",
+    "location": "Monastir, Tunisia",
+    "skills": [
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 7,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 5,
+    "full_name": "Nizar Harb",
+    "degree": "BSc Mathematics & CS",
+    "graduation_year": 2019,
+    "current_job_title": "Full Stack Developer",
+    "current_company": "github",
+    "location": "Tunis,Tunisia",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Devops",
+      "Java",
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 7,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 6,
+    "full_name": "Jawher",
+    "degree": "BSc Computer Science",
+    "graduation_year": 2020,
+    "current_job_title": "Full Stack Developer",
+    "current_company": "Github",
+    "location": "Tunisia",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Java",
+      "Jupyter",
+      "R"
+    ],
+    "total_positions": 0,
+    "years_experience": 6,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 7,
+    "full_name": "Oussama Ben Sassi",
+    "degree": "BSc Information Systems",
+    "graduation_year": 2024,
+    "current_job_title": "Research Scientist",
+    "current_company": null,
+    "location": "Gafsa-Tunisia",
+    "skills": [
+      "Python",
+      "R",
+      "Typescript",
+      "Vue.Js"
+    ],
+    "total_positions": 0,
+    "years_experience": 2,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 8,
+    "full_name": "Mohamed Rejeb",
+    "degree": "BSc Information Systems",
+    "graduation_year": 2022,
+    "current_job_title": "",
+    "current_company": "softylines",
+    "location": "Tunisia",
+    "skills": [],
+    "total_positions": 0,
+    "years_experience": 4,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 9,
+    "full_name": "Temani Afif",
+    "degree": "BSc Information Systems",
+    "graduation_year": 2019,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Tunisia",
+    "skills": [],
+    "total_positions": 0,
+    "years_experience": 7,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 10,
+    "full_name": "Cyborg",
+    "degree": "MSc Computer Science",
+    "graduation_year": 2020,
+    "current_job_title": "",
+    "current_company": "Cyb0r9",
+    "location": "Tunisia",
+    "skills": [
+      "Python",
+      "R"
+    ],
+    "total_positions": 0,
+    "years_experience": 6,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 11,
+    "full_name": "Shaheen Jawadi",
+    "degree": "BSc Information Systems",
+    "graduation_year": 2017,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Ariana, Tunisia",
+    "skills": [
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 9,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 12,
+    "full_name": "Iheb Briki",
+    "degree": "MSc Data Science",
+    "graduation_year": 2022,
+    "current_job_title": "Full Stack Developer",
+    "current_company": "MineBeat",
+    "location": "Sousse,Tunisia",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Java",
+      "R"
+    ],
+    "total_positions": 0,
+    "years_experience": 4,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 13,
+    "full_name": "Mohamed Aziz Ben Ismail",
+    "degree": "MSc Computer Science",
+    "graduation_year": 2023,
+    "current_job_title": "Software Engineer",
+    "current_company": "Dar-Blockchain",
+    "location": "Tunisia, Djerba",
+    "skills": [
+      "JavaScript",
+      "Java",
+      "R"
+    ],
+    "total_positions": 0,
+    "years_experience": 3,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 14,
+    "full_name": "Jason13",
+    "degree": "BSc Software Engineering",
+    "graduation_year": 2020,
+    "current_job_title": "",
+    "current_company": "⠨⠵⠨⠁ ⠨⠺⠨⠁⠨⠗⠨⠥⠨⠙⠨⠕",
+    "location": "Tunis, Tunisia",
+    "skills": [
+      "Python"
+    ],
+    "total_positions": 0,
+    "years_experience": 6,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 15,
+    "full_name": "Zied Snoussi",
+    "degree": "MSc Data Science",
+    "graduation_year": 2016,
+    "current_job_title": "Full Stack Developer",
+    "current_company": "Bysur",
+    "location": "Tunisia",
+    "skills": [
+      "JavaScript",
+      "Java",
+      "R",
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 10,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 16,
+    "full_name": "Mansouri Youssef",
+    "degree": "BSc Software Engineering",
+    "graduation_year": 2018,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "tunisia",
+    "skills": [
+      "JavaScript",
+      "Java",
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 8,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 17,
+    "full_name": "Mehdi Achour",
+    "degree": "MSc Data Science",
+    "graduation_year": 2016,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Tunisia",
+    "skills": [
+      "JavaScript",
+      "Java",
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 10,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 18,
+    "full_name": "Jamil Ben Brahim",
+    "degree": "MSc AI",
+    "graduation_year": 2017,
+    "current_job_title": "",
+    "current_company": "GettingApp 💪",
+    "location": "Tunisia",
+    "skills": [
+      "JavaScript",
+      "Java",
+      "R",
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 9,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 19,
+    "full_name": "Imed Jaberi",
+    "degree": "BSc Computer Science",
+    "graduation_year": 2017,
+    "current_job_title": "",
+    "current_company": "PaackEng",
+    "location": "Tunis, Tunisia",
+    "skills": [
+      "JavaScript",
+      "Java",
+      "Typescript",
+      "C++"
+    ],
+    "total_positions": 0,
+    "years_experience": 9,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 20,
+    "full_name": "Jasser Cherif",
+    "degree": "MSc AI",
+    "graduation_year": 2018,
+    "current_job_title": "Backend Developer",
+    "current_company": "ENSI",
+    "location": "Kelibia, Nabeul, Tunisia",
+    "skills": [
+      "Python",
+      "Java",
+      "Jupyter",
+      "R",
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 8,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 21,
+    "full_name": "Anouar Ben Saad",
+    "degree": "MSc Data Science",
+    "graduation_year": 2019,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Tunisia",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Java"
+    ],
+    "total_positions": 0,
+    "years_experience": 7,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 22,
+    "full_name": "Faouzi Rjili",
+    "degree": "MSc AI",
+    "graduation_year": 2018,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Ariana, Tunisia",
+    "skills": [
+      "Python",
+      "C++"
+    ],
+    "total_positions": 0,
+    "years_experience": 8,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 23,
+    "full_name": "Aicha Allagui",
+    "degree": "BSc Information Systems",
+    "graduation_year": 2016,
+    "current_job_title": "Software Engineer",
+    "current_company": "Higher institute of computer science",
+    "location": "Tunisia",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Java",
+      "Typescript",
+      "C++"
+    ],
+    "total_positions": 0,
+    "years_experience": 10,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 24,
+    "full_name": "Errraaa",
+    "degree": "BSc Electrical Engineering",
+    "graduation_year": 2021,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Tunisia",
+    "skills": [],
+    "total_positions": 0,
+    "years_experience": 5,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 25,
+    "full_name": "Fedy Wesleti",
+    "degree": "MSc Computer Science",
+    "graduation_year": 2023,
+    "current_job_title": "",
+    "current_company": "Fsociety TN",
+    "location": "Tunisia",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Java"
+    ],
+    "total_positions": 0,
+    "years_experience": 3,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 26,
+    "full_name": "Aymen Hmani",
+    "degree": "BSc Computer Science",
+    "graduation_year": 2024,
+    "current_job_title": "",
+    "current_company": "ESPRITads",
+    "location": "Tunisia",
+    "skills": [
+      "Python",
+      "R"
+    ],
+    "total_positions": 0,
+    "years_experience": 2,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 27,
+    "full_name": "Fouzai Mohamed Amine",
+    "degree": "BSc Networks",
+    "graduation_year": 2017,
+    "current_job_title": "DevOps Engineer",
+    "current_company": "CieloCosta",
+    "location": "Tunisia",
+    "skills": [
+      "Python",
+      "Devops",
+      "R",
+      "Azure",
+      "Rust"
+    ],
+    "total_positions": 0,
+    "years_experience": 9,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 28,
+    "full_name": "Chedli Ben Yaghlane",
+    "degree": "BSc Mathematics & CS",
+    "graduation_year": 2022,
+    "current_job_title": "Software Developer",
+    "current_company": "LaRINa-Research-Lab",
+    "location": "Tunisia",
+    "skills": [
+      "JavaScript",
+      "Java",
+      "R",
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 4,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 29,
+    "full_name": "Aziz Becha",
+    "degree": "MSc AI",
+    "graduation_year": 2020,
+    "current_job_title": "",
+    "current_company": "null",
+    "location": "Tunisia",
+    "skills": [
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 6,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 30,
+    "full_name": "Ahmed Rebai",
+    "degree": "BSc Software Engineering",
+    "graduation_year": 2017,
+    "current_job_title": "Data Scientist",
+    "current_company": "Value Digital Services Tunis Tunisia",
+    "location": "Tunis Tunisia",
+    "skills": [
+      "Python",
+      "Jupyter",
+      "R"
+    ],
+    "total_positions": 0,
+    "years_experience": 9,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 31,
+    "full_name": "Bedis Nbiba",
+    "degree": "BSc Electrical Engineering",
+    "graduation_year": 2017,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Tunisia",
+    "skills": [
+      "Typescript",
+      "Rust"
+    ],
+    "total_positions": 0,
+    "years_experience": 9,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 32,
+    "full_name": "Ala Bouali",
+    "degree": "BSc Computer Science",
+    "graduation_year": 2019,
+    "current_job_title": "Software Engineer",
+    "current_company": null,
+    "location": "Sfax, Tunisia",
+    "skills": [
+      "Python",
+      "R",
+      "Go"
+    ],
+    "total_positions": 0,
+    "years_experience": 7,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 33,
+    "full_name": "Ayoub Amer",
+    "degree": "BSc Electrical Engineering",
+    "graduation_year": 2023,
+    "current_job_title": "Backend Developer",
+    "current_company": "Dar-Blockchain",
+    "location": "Tunisia",
+    "skills": [
+      "Typescript",
+      "Rust"
+    ],
+    "total_positions": 0,
+    "years_experience": 3,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 34,
+    "full_name": "Malek Gara-Hellal",
+    "degree": "BSc Information Systems",
+    "graduation_year": 2020,
+    "current_job_title": "",
+    "current_company": "Jobflow-io",
+    "location": "Tunisia, Monastir",
+    "skills": [
+      "Python",
+      "Typescript",
+      "Go"
+    ],
+    "total_positions": 0,
+    "years_experience": 6,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 35,
+    "full_name": "El Acheche Anis",
+    "degree": "BSc Software Engineering",
+    "graduation_year": 2019,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Tunisia",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Java"
+    ],
+    "total_positions": 0,
+    "years_experience": 7,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 36,
+    "full_name": "Houssem Lahmer",
+    "degree": "BSc Software Engineering",
+    "graduation_year": 2022,
+    "current_job_title": "Embedded Systems Engineer",
+    "current_company": "National Engineering School of Tunis",
+    "location": "Tunis, Tunisia",
+    "skills": [
+      "Python",
+      "Jupyter",
+      "R"
+    ],
+    "total_positions": 0,
+    "years_experience": 4,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 37,
+    "full_name": "Yassine Cherni",
+    "degree": "BSc Electrical Engineering",
+    "graduation_year": 2017,
+    "current_job_title": "",
+    "current_company": "gomyrobot",
+    "location": "Tunisia",
+    "skills": [
+      "Python"
+    ],
+    "total_positions": 0,
+    "years_experience": 9,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 38,
+    "full_name": "Abdennour",
+    "degree": "BSc Networks",
+    "graduation_year": 2023,
+    "current_job_title": "Full Stack Developer",
+    "current_company": "rathath-it",
+    "location": "Tunisia",
+    "skills": [
+      "JavaScript",
+      "Devops",
+      "Java",
+      "R"
+    ],
+    "total_positions": 0,
+    "years_experience": 3,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 39,
+    "full_name": "Abir Lassoued",
+    "degree": "BSc Computer Science",
+    "graduation_year": 2019,
+    "current_job_title": "AI Engineer",
+    "current_company": null,
+    "location": "Tunisia",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Java",
+      "Jupyter",
+      "R",
+      "Data Science",
+      "Nlp"
+    ],
+    "total_positions": 0,
+    "years_experience": 7,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 40,
+    "full_name": "Youssef Mrabet",
+    "degree": "MSc AI",
+    "graduation_year": 2020,
+    "current_job_title": "Software Engineer",
+    "current_company": "IIT",
+    "location": "Sfax, Tunisia",
+    "skills": [
+      "JavaScript",
+      "Java",
+      "Jupyter",
+      "R",
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 6,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 41,
+    "full_name": "Mouheb Boucherb",
+    "degree": "BSc Networks",
+    "graduation_year": 2024,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Tunisia",
+    "skills": [
+      "C++"
+    ],
+    "total_positions": 0,
+    "years_experience": 2,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 42,
+    "full_name": "Mohamed Jeridi",
+    "degree": "BSc Computer Science",
+    "graduation_year": 2016,
+    "current_job_title": "Full Stack Developer",
+    "current_company": null,
+    "location": "Ariana, Tunisia",
+    "skills": [
+      "Devops",
+      "R",
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 10,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 43,
+    "full_name": "Atef Ben Ali",
+    "degree": "MSc Data Science",
+    "graduation_year": 2023,
+    "current_job_title": "",
+    "current_company": "Home",
+    "location": "Douz, Tunisia",
+    "skills": [
+      "JavaScript",
+      "Java"
+    ],
+    "total_positions": 0,
+    "years_experience": 3,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 44,
+    "full_name": "Jaafar Harabi",
+    "degree": "BSc Electrical Engineering",
+    "graduation_year": 2018,
+    "current_job_title": "",
+    "current_company": "Day Truck",
+    "location": "Tunisia",
+    "skills": [
+      "Java",
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 8,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 45,
+    "full_name": "Amira",
+    "degree": "BSc Mathematics & CS",
+    "graduation_year": 2023,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Tunis Tunisia",
+    "skills": [
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 3,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 46,
+    "full_name": "Mohamed Taoufik Tekaya",
+    "degree": "BSc Mathematics & CS",
+    "graduation_year": 2017,
+    "current_job_title": "Software Engineer",
+    "current_company": "StartUp-SME: Horizons Software Solutions",
+    "location": "Tunisia-Sousse",
+    "skills": [
+      "JavaScript",
+      "Java",
+      "R",
+      "Rust",
+      "Git"
+    ],
+    "total_positions": 0,
+    "years_experience": 9,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 47,
+    "full_name": "Oussama",
+    "degree": "MSc Computer Science",
+    "graduation_year": 2018,
+    "current_job_title": "",
+    "current_company": "eiilo",
+    "location": "France / Tunisia",
+    "skills": [
+      "JavaScript",
+      "Java",
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 8,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 48,
+    "full_name": "Chaher Dridi",
+    "degree": "MSc AI",
+    "graduation_year": 2019,
+    "current_job_title": "Full Stack Developer",
+    "current_company": null,
+    "location": "Tunisia",
+    "skills": [
+      "JavaScript",
+      "Angular",
+      "Devops",
+      "Java",
+      "Jupyter",
+      "R",
+      "Spring Boot"
+    ],
+    "total_positions": 0,
+    "years_experience": 7,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 49,
+    "full_name": "Selim Horri",
+    "degree": "MSc Data Science",
+    "graduation_year": 2017,
+    "current_job_title": "Data Engineer",
+    "current_company": "Oodrive",
+    "location": "Tunisia",
+    "skills": [
+      "Devops",
+      "Java",
+      "R",
+      "Cloud Computing",
+      "Data Engineering"
+    ],
+    "total_positions": 0,
+    "years_experience": 9,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 50,
+    "full_name": "Ahmed Nouira",
+    "degree": "BSc Mathematics & CS",
+    "graduation_year": 2019,
+    "current_job_title": "Software Engineer",
+    "current_company": "Looking for a Job",
+    "location": "Monastir, Tunisia",
+    "skills": [
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 7,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 51,
+    "full_name": "Nizar Harb",
+    "degree": "BSc Mathematics & CS",
+    "graduation_year": 2019,
+    "current_job_title": "Full Stack Developer",
+    "current_company": "github",
+    "location": "Tunis,Tunisia",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Devops",
+      "Java",
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 7,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 52,
+    "full_name": "Jawher",
+    "degree": "BSc Computer Science",
+    "graduation_year": 2020,
+    "current_job_title": "Full Stack Developer",
+    "current_company": "Github",
+    "location": "Tunisia",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Java",
+      "Jupyter",
+      "R"
+    ],
+    "total_positions": 0,
+    "years_experience": 6,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 53,
+    "full_name": "Mohamed Rejeb",
+    "degree": "BSc Information Systems",
+    "graduation_year": 2022,
+    "current_job_title": "",
+    "current_company": "softylines",
+    "location": "Tunisia",
+    "skills": [],
+    "total_positions": 0,
+    "years_experience": 4,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 54,
+    "full_name": "Cyborg",
+    "degree": "MSc Computer Science",
+    "graduation_year": 2020,
+    "current_job_title": "",
+    "current_company": "Cyb0r9",
+    "location": "Tunisia",
+    "skills": [
+      "Python",
+      "R"
+    ],
+    "total_positions": 0,
+    "years_experience": 6,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 55,
+    "full_name": "Shaheen Jawadi",
+    "degree": "BSc Information Systems",
+    "graduation_year": 2017,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Ariana, Tunisia",
+    "skills": [
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 9,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 56,
+    "full_name": "Mohamed Aziz Ben Ismail",
+    "degree": "MSc Computer Science",
+    "graduation_year": 2023,
+    "current_job_title": "Software Engineer",
+    "current_company": "Dar-Blockchain",
+    "location": "Tunisia, Djerba",
+    "skills": [
+      "JavaScript",
+      "Java",
+      "R"
+    ],
+    "total_positions": 0,
+    "years_experience": 3,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 57,
+    "full_name": "Zied Snoussi",
+    "degree": "MSc Data Science",
+    "graduation_year": 2016,
+    "current_job_title": "Full Stack Developer",
+    "current_company": "Bysur",
+    "location": "Tunisia",
+    "skills": [
+      "JavaScript",
+      "Java",
+      "R",
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 10,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 58,
+    "full_name": "Mansouri Youssef",
+    "degree": "BSc Software Engineering",
+    "graduation_year": 2018,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "tunisia",
+    "skills": [
+      "JavaScript",
+      "Java",
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 8,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 59,
+    "full_name": "Mehdi Achour",
+    "degree": "MSc Data Science",
+    "graduation_year": 2016,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Tunisia",
+    "skills": [
+      "JavaScript",
+      "Java",
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 10,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 60,
+    "full_name": "Anouar Ben Saad",
+    "degree": "MSc Data Science",
+    "graduation_year": 2019,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Tunisia",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Java"
+    ],
+    "total_positions": 0,
+    "years_experience": 7,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 61,
+    "full_name": "Faouzi Rjili",
+    "degree": "MSc AI",
+    "graduation_year": 2018,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Ariana, Tunisia",
+    "skills": [
+      "Python",
+      "C++"
+    ],
+    "total_positions": 0,
+    "years_experience": 8,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 62,
+    "full_name": "Pebble",
+    "degree": "BSc Software Engineering",
+    "graduation_year": 2022,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Tunisia, Tunis",
+    "skills": [
+      "Java",
+      "Typescript",
+      "Go"
+    ],
+    "total_positions": 0,
+    "years_experience": 4,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 63,
+    "full_name": "Aicha Allagui",
+    "degree": "BSc Information Systems",
+    "graduation_year": 2016,
+    "current_job_title": "Software Engineer",
+    "current_company": "Higher institute of computer science",
+    "location": "Tunisia",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Java",
+      "Typescript",
+      "C++"
+    ],
+    "total_positions": 0,
+    "years_experience": 10,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 64,
+    "full_name": "Errraaa",
+    "degree": "BSc Electrical Engineering",
+    "graduation_year": 2021,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Tunisia",
+    "skills": [],
+    "total_positions": 0,
+    "years_experience": 5,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 65,
+    "full_name": "Aymen Hmani",
+    "degree": "BSc Computer Science",
+    "graduation_year": 2024,
+    "current_job_title": "",
+    "current_company": "ESPRITads",
+    "location": "Tunisia",
+    "skills": [
+      "Python",
+      "R"
+    ],
+    "total_positions": 0,
+    "years_experience": 2,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 66,
+    "full_name": "Fouzai Mohamed Amine",
+    "degree": "BSc Networks",
+    "graduation_year": 2017,
+    "current_job_title": "DevOps Engineer",
+    "current_company": "CieloCosta",
+    "location": "Tunisia",
+    "skills": [
+      "Python",
+      "Devops",
+      "R",
+      "Azure",
+      "Rust"
+    ],
+    "total_positions": 0,
+    "years_experience": 9,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 67,
+    "full_name": "Chedli Ben Yaghlane",
+    "degree": "BSc Mathematics & CS",
+    "graduation_year": 2022,
+    "current_job_title": "Software Developer",
+    "current_company": "LaRINa-Research-Lab",
+    "location": "Tunisia",
+    "skills": [
+      "JavaScript",
+      "Java",
+      "R",
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 4,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 68,
+    "full_name": "Aziz Becha",
+    "degree": "MSc AI",
+    "graduation_year": 2020,
+    "current_job_title": "",
+    "current_company": "null",
+    "location": "Tunisia",
+    "skills": [
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 6,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 69,
+    "full_name": "Ahmed Rebai",
+    "degree": "BSc Software Engineering",
+    "graduation_year": 2017,
+    "current_job_title": "Data Scientist",
+    "current_company": "Value Digital Services Tunis Tunisia",
+    "location": "Tunis Tunisia",
+    "skills": [
+      "Python",
+      "Jupyter",
+      "R"
+    ],
+    "total_positions": 0,
+    "years_experience": 9,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 70,
+    "full_name": "Bedis Nbiba",
+    "degree": "BSc Electrical Engineering",
+    "graduation_year": 2017,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Tunisia",
+    "skills": [
+      "Typescript",
+      "Rust"
+    ],
+    "total_positions": 0,
+    "years_experience": 9,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 71,
+    "full_name": "Ala Bouali",
+    "degree": "BSc Computer Science",
+    "graduation_year": 2019,
+    "current_job_title": "Software Engineer",
+    "current_company": null,
+    "location": "Sfax, Tunisia",
+    "skills": [
+      "Python",
+      "R",
+      "Go"
+    ],
+    "total_positions": 0,
+    "years_experience": 7,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 72,
+    "full_name": "Ayoub Amer",
+    "degree": "BSc Electrical Engineering",
+    "graduation_year": 2023,
+    "current_job_title": "Backend Developer",
+    "current_company": "Dar-Blockchain",
+    "location": "Tunisia",
+    "skills": [
+      "Typescript",
+      "Rust"
+    ],
+    "total_positions": 0,
+    "years_experience": 3,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 73,
+    "full_name": "Malek Gara-Hellal",
+    "degree": "BSc Information Systems",
+    "graduation_year": 2020,
+    "current_job_title": "",
+    "current_company": "Jobflow-io",
+    "location": "Tunisia, Monastir",
+    "skills": [
+      "Python",
+      "Typescript",
+      "Go"
+    ],
+    "total_positions": 0,
+    "years_experience": 6,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 74,
+    "full_name": "El Acheche Anis",
+    "degree": "BSc Software Engineering",
+    "graduation_year": 2019,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Tunisia",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Java"
+    ],
+    "total_positions": 0,
+    "years_experience": 7,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 75,
+    "full_name": "Houssem Lahmer",
+    "degree": "BSc Software Engineering",
+    "graduation_year": 2022,
+    "current_job_title": "Embedded Systems Engineer",
+    "current_company": "National Engineering School of Tunis",
+    "location": "Tunis, Tunisia",
+    "skills": [
+      "Python",
+      "Jupyter",
+      "R"
+    ],
+    "total_positions": 0,
+    "years_experience": 4,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 76,
+    "full_name": "Yassine Cherni",
+    "degree": "BSc Electrical Engineering",
+    "graduation_year": 2017,
+    "current_job_title": "",
+    "current_company": "gomyrobot",
+    "location": "Tunisia",
+    "skills": [
+      "Python"
+    ],
+    "total_positions": 0,
+    "years_experience": 9,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 77,
+    "full_name": "Abdennour",
+    "degree": "BSc Networks",
+    "graduation_year": 2023,
+    "current_job_title": "Full Stack Developer",
+    "current_company": "rathath-it",
+    "location": "Tunisia",
+    "skills": [
+      "JavaScript",
+      "Devops",
+      "Java",
+      "R"
+    ],
+    "total_positions": 0,
+    "years_experience": 3,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 78,
+    "full_name": "Abir Lassoued",
+    "degree": "BSc Computer Science",
+    "graduation_year": 2019,
+    "current_job_title": "AI Engineer",
+    "current_company": null,
+    "location": "Tunisia",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Java",
+      "Jupyter",
+      "R",
+      "Data Science",
+      "Nlp"
+    ],
+    "total_positions": 0,
+    "years_experience": 7,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 79,
+    "full_name": "Youssef Mrabet",
+    "degree": "MSc AI",
+    "graduation_year": 2020,
+    "current_job_title": "Software Engineer",
+    "current_company": "IIT",
+    "location": "Sfax, Tunisia",
+    "skills": [
+      "JavaScript",
+      "Java",
+      "Jupyter",
+      "R",
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 6,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 80,
+    "full_name": "Mouheb Boucherb",
+    "degree": "BSc Networks",
+    "graduation_year": 2024,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Tunisia",
+    "skills": [
+      "C++"
+    ],
+    "total_positions": 0,
+    "years_experience": 2,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 81,
+    "full_name": "Mohamed Jeridi",
+    "degree": "BSc Computer Science",
+    "graduation_year": 2016,
+    "current_job_title": "Full Stack Developer",
+    "current_company": null,
+    "location": "Ariana, Tunisia",
+    "skills": [
+      "Devops",
+      "R",
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 10,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 82,
+    "full_name": "Atef Ben Ali",
+    "degree": "MSc Data Science",
+    "graduation_year": 2023,
+    "current_job_title": "",
+    "current_company": "Home",
+    "location": "Douz, Tunisia",
+    "skills": [
+      "JavaScript",
+      "Java"
+    ],
+    "total_positions": 0,
+    "years_experience": 3,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 83,
+    "full_name": "Jaafar Harabi",
+    "degree": "BSc Electrical Engineering",
+    "graduation_year": 2018,
+    "current_job_title": "",
+    "current_company": "Day Truck",
+    "location": "Tunisia",
+    "skills": [
+      "Java",
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 8,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 84,
+    "full_name": "Amira",
+    "degree": "BSc Mathematics & CS",
+    "graduation_year": 2023,
+    "current_job_title": "",
+    "current_company": null,
+    "location": "Tunis Tunisia",
+    "skills": [
+      "Typescript"
+    ],
+    "total_positions": 0,
+    "years_experience": 3,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  },
+  {
+    "alumni_id": 85,
+    "full_name": "Mohamed Taoufik Tekaya",
+    "degree": "BSc Mathematics & CS",
+    "graduation_year": 2017,
+    "current_job_title": "Software Engineer",
+    "current_company": "StartUp-SME: Horizons Software Solutions",
+    "location": "Tunisia-Sousse",
+    "skills": [
+      "JavaScript",
+      "Java",
+      "R",
+      "Rust",
+      "Git"
+    ],
+    "total_positions": 0,
+    "years_experience": 9,
+    "seniority_level": 2,
+    "seniority_label": "Mid-Level"
+  }
+]

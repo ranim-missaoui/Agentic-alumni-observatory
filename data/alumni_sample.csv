@@ -1,0 +1,11 @@
+full_name,email,degree,graduation_year,skills,github_username,linkedin_url,current_job_title,current_company,location
+Ahmed Ben Ali,ahmed.benali@email.com,BSc Computer Science,2021,"Python,SQL,Machine Learning",ahmedbenali,https://www.linkedin.com/in/ahmed-ben-ali-tunisia,,,Tunis
+Fatma Trabelsi,fatma.trabelsi@email.com,MSc Data Science,2022,"Deep Learning,TensorFlow,Python",,https://www.linkedin.com/in/fatma-trabelsi,Data Scientist,Orange Tunisia,Tunis
+Mohamed Karim,mohamed.karim@email.com,BSc Software Engineering,2020,"JavaScript,React,Node.js",mkarim_dev,https://www.linkedin.com/in/mohamed-karim-dev,Frontend Developer,Vermeg,Tunis
+Sarra Mansouri,sarra.mansouri@email.com,BSc Information Systems,2023,"SQL,Power BI,Data Analysis",,,,,Sfax
+Yassine Chahed,yassine.chahed@email.com,MSc AI,2021,"Python,Scikit-learn,Docker",ychahed,https://www.linkedin.com/in/yassine-chahed,ML Engineer,Capgemini,Paris
+Ines Bouazizi,ines.bouazizi@email.com,BSc Computer Science,2022,"Java,Spring Boot,SQL",,,Backend Developer,Sofrecom,Tunis
+Omar Slimani,omar.slimani@email.com,BSc Networks,2020,"Linux,Docker,Kubernetes",oslimani_ops,https://www.linkedin.com/in/omar-slimani-ops,DevOps Engineer,Microsoft,Casablanca
+Rim Gharbi,rim.gharbi@email.com,MSc Data Science,2023,"Python,NLP,Machine Learning",,,,,Tunis
+Khalil Ayari,khalil.ayari@email.com,BSc Software Engineering,2021,"Python,Django,PostgreSQL",khalil_dev,,Full Stack Developer,Startup Inc.,Tunis
+Amira Jbeli,,BSc Computer Science,2019,"C++,Embedded Systems",,,,STMicroelectronics,

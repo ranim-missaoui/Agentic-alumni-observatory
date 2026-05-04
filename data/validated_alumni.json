@@ -1,0 +1,286 @@
+[
+  {
+    "full_name": "Ahmed Ben Ali",
+    "email": "ahmed.benali@email.com",
+    "degree": "BSc Computer Science",
+    "graduation_year": 2021,
+    "skills": "Python,SQL,Machine Learning",
+    "github_username": "ahmedbenali",
+    "current_job_title": "Full Stack Developer",
+    "current_company": "Startup Inc.",
+    "location": "Tunis",
+    "linkedin_job_title": "Full Stack Developer",
+    "linkedin_company": "Startup Inc.",
+    "linkedin_skills": [
+      "Data Analysis",
+      "Power BI",
+      "SQL"
+    ],
+    "linkedin_connections": 124,
+    "source": "mock_linkedin",
+    "merged_skills": [
+      "Data Analysis",
+      "Machine Learning",
+      "Power Bi",
+      "Python",
+      "Sql"
+    ],
+    "scraped_at": "2026-05-01T12:27:14.452266"
+  },
+  {
+    "full_name": "Fatma Trabelsi",
+    "email": "fatma.trabelsi@email.com",
+    "degree": "MSc Data Science",
+    "graduation_year": 2022,
+    "skills": "Deep Learning,TensorFlow,Python",
+    "github_username": "",
+    "current_job_title": "Data Scientist",
+    "current_company": "Orange Tunisia",
+    "location": "Tunis",
+    "linkedin_job_title": "Software Engineer",
+    "linkedin_company": "Google",
+    "linkedin_skills": [
+      "Python",
+      "Machine Learning",
+      "SQL"
+    ],
+    "linkedin_connections": 230,
+    "source": "mock_linkedin",
+    "merged_skills": [
+      "Deep Learning",
+      "Machine Learning",
+      "Python",
+      "Sql",
+      "TensorFlow"
+    ],
+    "scraped_at": "2026-05-01T12:27:14.452542"
+  },
+  {
+    "full_name": "Mohamed Karim",
+    "email": "mohamed.karim@email.com",
+    "degree": "BSc Software Engineering",
+    "graduation_year": 2020,
+    "skills": "JavaScript,React,Node.js",
+    "github_username": "mkarim_dev",
+    "current_job_title": "Frontend Developer",
+    "current_company": "Vermeg",
+    "location": "Tunis",
+    "linkedin_job_title": "Research Scientist",
+    "linkedin_company": "Google",
+    "linkedin_skills": [
+      "Python",
+      "Machine Learning",
+      "SQL"
+    ],
+    "linkedin_connections": 460,
+    "source": "mock_linkedin",
+    "merged_skills": [
+      "JavaScript",
+      "Machine Learning",
+      "Node.js",
+      "Python",
+      "React",
+      "Sql"
+    ],
+    "scraped_at": "2026-05-01T12:27:15.017799"
+  },
+  {
+    "full_name": "Sarra Mansouri",
+    "email": "sarra.mansouri@email.com",
+    "degree": "BSc Information Systems",
+    "graduation_year": 2023,
+    "skills": "SQL,Power BI,Data Analysis",
+    "github_username": "",
+    "current_job_title": "Software Engineer",
+    "current_company": "Google",
+    "location": "Sfax",
+    "linkedin_job_title": "Software Engineer",
+    "linkedin_company": "Google",
+    "linkedin_skills": [
+      "Python",
+      "Machine Learning",
+      "SQL"
+    ],
+    "linkedin_connections": 380,
+    "source": "mock_linkedin",
+    "merged_skills": [
+      "Data Analysis",
+      "Machine Learning",
+      "Power Bi",
+      "Python",
+      "Sql"
+    ],
+    "scraped_at": "2026-05-01T12:27:15.018290"
+  },
+  {
+    "full_name": "Yassine Chahed",
+    "email": "yassine.chahed@email.com",
+    "degree": "MSc AI",
+    "graduation_year": 2021,
+    "skills": "Python,Scikit-learn,Docker",
+    "github_username": "ychahed",
+    "current_job_title": "ML Engineer",
+    "current_company": "Capgemini",
+    "location": "Paris",
+    "linkedin_job_title": "Research Scientist",
+    "linkedin_company": "Capgemini",
+    "linkedin_skills": [
+      "Python",
+      "Machine Learning",
+      "SQL"
+    ],
+    "linkedin_connections": 335,
+    "source": "mock_linkedin",
+    "merged_skills": [
+      "Docker",
+      "Machine Learning",
+      "Python",
+      "Scikit-Learn",
+      "Sql"
+    ],
+    "scraped_at": "2026-05-01T12:27:15.581586"
+  },
+  {
+    "full_name": "Ines Bouazizi",
+    "email": "ines.bouazizi@email.com",
+    "degree": "BSc Computer Science",
+    "graduation_year": 2022,
+    "skills": "Java,Spring Boot,SQL",
+    "github_username": "",
+    "current_job_title": "Backend Developer",
+    "current_company": "Sofrecom",
+    "location": "Tunis",
+    "linkedin_job_title": "Backend Developer",
+    "linkedin_company": "Google",
+    "linkedin_skills": [
+      "Python",
+      "Machine Learning",
+      "SQL"
+    ],
+    "linkedin_connections": 440,
+    "source": "mock_linkedin",
+    "merged_skills": [
+      "Java",
+      "Machine Learning",
+      "Python",
+      "Spring Boot",
+      "Sql"
+    ],
+    "scraped_at": "2026-05-01T12:27:15.581839"
+  },
+  {
+    "full_name": "Omar Slimani",
+    "email": "omar.slimani@email.com",
+    "degree": "BSc Networks",
+    "graduation_year": 2020,
+    "skills": "Linux,Docker,Kubernetes",
+    "github_username": "oslimani_ops",
+    "current_job_title": "DevOps Engineer",
+    "current_company": "Microsoft",
+    "location": "Casablanca",
+    "linkedin_job_title": "Full Stack Developer",
+    "linkedin_company": "Google",
+    "linkedin_skills": [
+      "Python",
+      "Machine Learning",
+      "SQL"
+    ],
+    "linkedin_connections": 180,
+    "source": "mock_linkedin",
+    "merged_skills": [
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "Machine Learning",
+      "Python",
+      "Sql"
+    ],
+    "scraped_at": "2026-05-01T12:27:16.145232"
+  },
+  {
+    "full_name": "Rim Gharbi",
+    "email": "rim.gharbi@email.com",
+    "degree": "MSc Data Science",
+    "graduation_year": 2023,
+    "skills": "Python,NLP,Machine Learning",
+    "github_username": "",
+    "current_job_title": "Product Manager",
+    "current_company": "Vermeg",
+    "location": "Tunis",
+    "linkedin_job_title": "Product Manager",
+    "linkedin_company": "Vermeg",
+    "linkedin_skills": [
+      "Java",
+      "Spring Boot",
+      "Docker"
+    ],
+    "linkedin_connections": 318,
+    "source": "mock_linkedin",
+    "merged_skills": [
+      "Docker",
+      "Java",
+      "Machine Learning",
+      "Nlp",
+      "Python",
+      "Spring Boot"
+    ],
+    "scraped_at": "2026-05-01T12:27:16.145524"
+  },
+  {
+    "full_name": "Khalil Ayari",
+    "email": "khalil.ayari@email.com",
+    "degree": "BSc Software Engineering",
+    "graduation_year": 2021,
+    "skills": "Python,Django,PostgreSQL",
+    "github_username": "khalil_dev",
+    "current_job_title": "Full Stack Developer",
+    "current_company": "Startup Inc.",
+    "location": "Tunis",
+    "linkedin_job_title": "Research Scientist",
+    "linkedin_company": "Sofrecom",
+    "linkedin_skills": [
+      "Data Analysis",
+      "Power BI",
+      "SQL"
+    ],
+    "linkedin_connections": 229,
+    "source": "mock_linkedin",
+    "merged_skills": [
+      "Data Analysis",
+      "Django",
+      "PostgreSQL",
+      "Power Bi",
+      "Python",
+      "Sql"
+    ],
+    "scraped_at": "2026-05-01T12:27:16.695496"
+  },
+  {
+    "full_name": "Amira Jbeli",
+    "email": null,
+    "degree": "BSc Computer Science",
+    "graduation_year": 2019,
+    "skills": "C++,Embedded Systems",
+    "github_username": "",
+    "current_job_title": "Data Scientist",
+    "current_company": "STMicroelectronics",
+    "location": null,
+    "linkedin_job_title": "Data Scientist",
+    "linkedin_company": "Microsoft",
+    "linkedin_skills": [
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "linkedin_connections": 341,
+    "source": "mock_linkedin",
+    "merged_skills": [
+      "C++",
+      "Embedded Systems",
+      "JavaScript",
+      "Node.js",
+      "React"
+    ],
+    "scraped_at": "2026-05-01T12:27:16.695954"
+  }
+]

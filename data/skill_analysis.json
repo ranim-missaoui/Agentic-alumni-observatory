@@ -1,0 +1,107 @@
+{
+  "total_unique_skills": 20,
+  "top_skills": [
+    {
+      "skill": "Java",
+      "count": 24
+    },
+    {
+      "skill": "JavaScript",
+      "count": 21
+    },
+    {
+      "skill": "R",
+      "count": 21
+    },
+    {
+      "skill": "Typescript",
+      "count": 21
+    },
+    {
+      "skill": "Python",
+      "count": 20
+    },
+    {
+      "skill": "Jupyter",
+      "count": 7
+    },
+    {
+      "skill": "Devops",
+      "count": 6
+    },
+    {
+      "skill": "C++",
+      "count": 4
+    },
+    {
+      "skill": "Rust",
+      "count": 4
+    },
+    {
+      "skill": "Go",
+      "count": 2
+    },
+    {
+      "skill": "Angular",
+      "count": 1
+    },
+    {
+      "skill": "Spring Boot",
+      "count": 1
+    },
+    {
+      "skill": "Cloud Computing",
+      "count": 1
+    },
+    {
+      "skill": "Data Engineering",
+      "count": 1
+    },
+    {
+      "skill": "Vue.Js",
+      "count": 1
+    }
+  ],
+  "trending_skills": [
+    "Go"
+  ],
+  "market_demanded_present": [
+    "Go"
+  ],
+  "curriculum_skills_not_seen": [
+    "Algorithms",
+    "Data Structures",
+    "Mathematics",
+    "Networks",
+    "Object Oriented Programming",
+    "Operating Systems",
+    "SQL"
+  ],
+  "market_gaps": [],
+  "skill_frequency": {
+    "JavaScript": 21,
+    "Angular": 1,
+    "Devops": 6,
+    "Java": 24,
+    "Jupyter": 7,
+    "R": 21,
+    "Spring Boot": 1,
+    "Cloud Computing": 1,
+    "Data Engineering": 1,
+    "Python": 20,
+    "Typescript": 21,
+    "Vue.Js": 1,
+    "React": 1,
+    "C++": 4,
+    "Azure": 1,
+    "Rust": 4,
+    "Go": 2,
+    "Data Science": 1,
+    "Nlp": 1,
+    "Git": 1
+  },
+  "market_demand": {
+    "Go": 20
+  },
+  "data_source": "job_platform_scrape"
+}

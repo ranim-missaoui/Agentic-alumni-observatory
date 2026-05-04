@@ -1,0 +1,69 @@
+[
+  {
+    "record": {
+      "github_username": "AhmedBenaissa-Work",
+      "source": "github",
+      "full_name": "",
+      "bio": "",
+      "location": "Tunisia",
+      "languages": [
+        "JavaScript",
+        "Java",
+        "Python"
+      ],
+      "merged_skills": [
+        "Java",
+        "JavaScript",
+        "Python"
+      ],
+      "current_job_title": "",
+      "graduation_year": 2024,
+      "degree": "BSc Mathematics & CS",
+      "email": "@outlook.com",
+      "scraped_at": "2026-05-04T22:25:01.349785"
+    },
+    "is_valid": false,
+    "errors": [
+      "Missing required field: 'full_name'"
+    ],
+    "warnings": [
+      "Email format suspicious: '@outlook.com'",
+      "No current job title found",
+      "No current company found"
+    ],
+    "validated_at": "2026-05-04T22:25:01.353249"
+  },
+  {
+    "record": {
+      "github_username": "lamisChebbi",
+      "source": "github",
+      "full_name": "",
+      "bio": "👩‍💻Angular GDE|Senior software engineer 👩‍🏫Trainer. Speaker. Content creator.  Love #Angular #Java.",
+      "location": "Tunisia",
+      "website": "https://medium.com/@chebbi.lamis",
+      "languages": [
+        "TypeScript"
+      ],
+      "merged_skills": [
+        "Angular",
+        "Java",
+        "R",
+        "Typescript"
+      ],
+      "current_job_title": "Software Engineer",
+      "graduation_year": 2022,
+      "degree": "BSc Computer Science",
+      "email": "@gmail.com",
+      "scraped_at": "2026-05-04T22:25:01.350187"
+    },
+    "is_valid": false,
+    "errors": [
+      "Missing required field: 'full_name'"
+    ],
+    "warnings": [
+      "Email format suspicious: '@gmail.com'",
+      "No current company found"
+    ],
+    "validated_at": "2026-05-04T22:25:01.353862"
+  }
+]

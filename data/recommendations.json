@@ -1,0 +1,117 @@
+[
+  {
+    "student_id": 1,
+    "student_name": "Nour Belhaj",
+    "program": "BSc Computer Science",
+    "suggested_careers": [
+      {
+        "title": "Full Stack Developer",
+        "alumni_count": 3
+      },
+      {
+        "title": "Software Engineer",
+        "alumni_count": 2
+      },
+      {
+        "title": "Research Scientist",
+        "alumni_count": 1
+      }
+    ],
+    "missing_skills": [
+      "Nlp",
+      "Azure",
+      "Rust",
+      "Java",
+      "Jupyter"
+    ],
+    "certifications": [
+      "Google ML Certificate",
+      "AWS ML Specialty",
+      "DeepLearning.AI TensorFlow",
+      "IBM Data Science"
+    ],
+    "internships": [
+      "AI Research Internship",
+      "Data Science Intern",
+      "ML Engineering Intern"
+    ],
+    "similar_alumni_count": 22,
+    "score": 0.47
+  },
+  {
+    "student_id": 2,
+    "student_name": "Aziz Hamdi",
+    "program": "MSc Data Science",
+    "suggested_careers": [
+      {
+        "title": "Full Stack Developer",
+        "alumni_count": 7
+      },
+      {
+        "title": "Software Engineer",
+        "alumni_count": 5
+      },
+      {
+        "title": "Data Engineer",
+        "alumni_count": 1
+      }
+    ],
+    "missing_skills": [
+      "Azure",
+      "Typescript",
+      "Data Science",
+      "Git",
+      "Cloud Computing"
+    ],
+    "certifications": [
+      "DeepLearning.AI Specialization",
+      "Fast.ai Practical DL",
+      "IBM Data Science",
+      "Google Data Analytics"
+    ],
+    "internships": [
+      "General Software Engineering Intern"
+    ],
+    "similar_alumni_count": 33,
+    "score": 0.7
+  },
+  {
+    "student_id": 3,
+    "student_name": "Rania Fourti",
+    "program": "BSc Software Engineering",
+    "suggested_careers": [
+      {
+        "title": "Full Stack Developer",
+        "alumni_count": 6
+      },
+      {
+        "title": "Software Engineer",
+        "alumni_count": 4
+      },
+      {
+        "title": "Data Engineer",
+        "alumni_count": 1
+      }
+    ],
+    "missing_skills": [
+      "Python",
+      "Typescript",
+      "Data Science",
+      "Git",
+      "Cloud Computing"
+    ],
+    "certifications": [
+      "Meta Frontend Developer",
+      "freeCodeCamp Full Stack",
+      "Docker Certified Associate",
+      "CKA (Kubernetes)"
+    ],
+    "internships": [
+      "Frontend Intern",
+      "Full Stack Intern",
+      "UX/UI Intern"
+    ],
+    "similar_alumni_count": 28,
+    "score": 0.6
+  }
+]

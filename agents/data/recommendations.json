@@ -1,0 +1,118 @@
+[
+  {
+    "student_id": 1,
+    "student_name": "Nour Belhaj",
+    "program": "BSc Computer Science",
+    "suggested_careers": [
+      {
+        "title": "Full Stack Developer",
+        "alumni_count": 6
+      },
+      {
+        "title": "Software Engineer",
+        "alumni_count": 4
+      },
+      {
+        "title": "DevOps Engineer",
+        "alumni_count": 2
+      }
+    ],
+    "missing_skills": [
+      "Jupyter",
+      "Devops",
+      "C++",
+      "Nlp",
+      "Azure"
+    ],
+    "certifications": [
+      "Google ML Certificate",
+      "AWS ML Specialty",
+      "DeepLearning.AI TensorFlow",
+      "IBM Data Science"
+    ],
+    "internships": [
+      "AI Research Internship",
+      "Data Science Intern",
+      "ML Engineering Intern"
+    ],
+    "similar_alumni_count": 38,
+    "score": 0.45
+  },
+  {
+    "student_id": 2,
+    "student_name": "Aziz Hamdi",
+    "program": "MSc Data Science",
+    "suggested_careers": [
+      {
+        "title": "Full Stack Developer",
+        "alumni_count": 13
+      },
+      {
+        "title": "Software Engineer",
+        "alumni_count": 10
+      },
+      {
+        "title": "Data Engineer",
+        "alumni_count": 2
+      }
+    ],
+    "missing_skills": [
+      "Devops",
+      "C++",
+      "Spring Boot",
+      "React",
+      "Nlp"
+    ],
+    "certifications": [
+      "DeepLearning.AI Specialization",
+      "Fast.ai Practical DL",
+      "Docker Certified Associate",
+      "CKA (Kubernetes)"
+    ],
+    "internships": [
+      "Cloud Intern",
+      "Platform Engineering Intern"
+    ],
+    "similar_alumni_count": 59,
+    "score": 0.69
+  },
+  {
+    "student_id": 3,
+    "student_name": "Rania Fourti",
+    "program": "BSc Software Engineering",
+    "suggested_careers": [
+      {
+        "title": "Full Stack Developer",
+        "alumni_count": 11
+      },
+      {
+        "title": "Software Engineer",
+        "alumni_count": 8
+      },
+      {
+        "title": "Data Engineer",
+        "alumni_count": 2
+      }
+    ],
+    "missing_skills": [
+      "Devops",
+      "Spring Boot",
+      "C++",
+      "React",
+      "Nlp"
+    ],
+    "certifications": [
+      "Docker Certified Associate",
+      "CKA (Kubernetes)",
+      "AWS DevOps Engineer",
+      "Meta Frontend Developer"
+    ],
+    "internships": [
+      "Cloud Intern",
+      "Platform Engineering Intern",
+      "Frontend Intern"
+    ],
+    "similar_alumni_count": 49,
+    "score": 0.58
+  }
+]

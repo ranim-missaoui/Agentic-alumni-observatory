@@ -1,0 +1,177 @@
+{
+  "total_alumni_analysed": 85,
+  "sector_distribution": {
+    "Other": 83,
+    "Tech": 2
+  },
+  "top_locations": [
+    [
+      "Tunisia",
+      48
+    ],
+    [
+      "Ariana, Tunisia",
+      6
+    ],
+    [
+      "Tunis, Tunisia",
+      4
+    ],
+    [
+      "Tunis Tunisia",
+      4
+    ],
+    [
+      "Sfax, Tunisia",
+      4
+    ],
+    [
+      "Monastir, Tunisia",
+      2
+    ],
+    [
+      "Tunis,Tunisia",
+      2
+    ],
+    [
+      "Tunisia, Djerba",
+      2
+    ],
+    [
+      "tunisia",
+      2
+    ],
+    [
+      "Tunisia, Monastir",
+      2
+    ]
+  ],
+  "seniority_distribution": {
+    "Mid-Level": 85
+  },
+  "experience_buckets": {
+    "6+ yrs": 59,
+    "0-2 yrs": 5,
+    "3-5 yrs": 21
+  },
+  "common_jobs_by_degree": {
+    "MSc AI": [
+      {
+        "title": "",
+        "count": 5
+      },
+      {
+        "title": "Full Stack Developer",
+        "count": 2
+      },
+      {
+        "title": "Software Engineer",
+        "count": 2
+      }
+    ],
+    "MSc Data Science": [
+      {
+        "title": "",
+        "count": 6
+      },
+      {
+        "title": "Full Stack Developer",
+        "count": 3
+      },
+      {
+        "title": "Data Engineer",
+        "count": 2
+      }
+    ],
+    "BSc Software Engineering": [
+      {
+        "title": "",
+        "count": 7
+      },
+      {
+        "title": "Data Scientist",
+        "count": 2
+      },
+      {
+        "title": "Embedded Systems Engineer",
+        "count": 2
+      }
+    ],
+    "BSc Mathematics & CS": [
+      {
+        "title": "Software Engineer",
+        "count": 4
+      },
+      {
+        "title": "Full Stack Developer",
+        "count": 2
+      },
+      {
+        "title": "Software Developer",
+        "count": 2
+      }
+    ],
+    "BSc Computer Science": [
+      {
+        "title": "Full Stack Developer",
+        "count": 4
+      },
+      {
+        "title": "",
+        "count": 3
+      },
+      {
+        "title": "Software Engineer",
+        "count": 2
+      }
+    ],
+    "BSc Information Systems": [
+      {
+        "title": "",
+        "count": 7
+      },
+      {
+        "title": "Software Engineer",
+        "count": 2
+      },
+      {
+        "title": "Research Scientist",
+        "count": 1
+      }
+    ],
+    "MSc Computer Science": [
+      {
+        "title": "",
+        "count": 4
+      },
+      {
+        "title": "Software Engineer",
+        "count": 2
+      }
+    ],
+    "BSc Electrical Engineering": [
+      {
+        "title": "",
+        "count": 8
+      },
+      {
+        "title": "Backend Developer",
+        "count": 2
+      }
+    ],
+    "BSc Networks": [
+      {
+        "title": "DevOps Engineer",
+        "count": 2
+      },
+      {
+        "title": "Full Stack Developer",
+        "count": 2
+      },
+      {
+        "title": "",
+        "count": 2
+      }
+    ]
+  }
+}
