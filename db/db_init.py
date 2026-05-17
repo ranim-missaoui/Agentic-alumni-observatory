@@ -27,16 +27,21 @@ SCHEMA_PATH = next((p for p in _schema_candidates if os.path.exists(p)), _schema
 
 
 def get_connection() -> sqlite3.Connection:
-    conn = sqlite3.connect(DB_PATH)
+    conn = sqlite3.connect(DB_PATH, check_same_thread=False, timeout=30)
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA foreign_keys = ON")
+    conn.execute("PRAGMA journal_mode = WAL")
+    conn.commit()
     return conn
 
 
 def init_db():
     if not os.path.exists(SCHEMA_PATH):
-        raise FileNotFoundError(f"schema.sql not found at {SCHEMA_PATH}")
-    with open(SCHEMA_PATH, "r") as f:
+        raise FileNotFoundError(
+            f"schema.sql not found. Looked at: {SCHEMA_PATH}\n"
+            f"Make sure schema.sql is in the project root or next to db_init.py."
+        )
+    with open(SCHEMA_PATH, "r", encoding="utf-8") as f:
         sql = f.read()
     conn = get_connection()
     conn.executescript(sql)

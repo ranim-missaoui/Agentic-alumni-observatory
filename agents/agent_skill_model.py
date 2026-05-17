@@ -13,7 +13,9 @@ import mesa
 
 log = logging.getLogger("AgentSkillModel")
 
-DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data")
+_HERE = os.path.dirname(os.path.abspath(__file__))
+DATA_DIR = os.path.join(_HERE, "data") if os.path.isdir(os.path.join(_HERE, "data")) \
+    else os.path.join(os.path.dirname(_HERE), "data")
 
 # Fallback market skills if scraper couldn't reach job sites
 FALLBACK_MARKET_SKILLS = {
@@ -69,11 +71,10 @@ class AgentSkillModel(mesa.Agent):
         top_market = sorted(market_skills, key=market_skills.get, reverse=True)[:20]
         market_gaps = [s for s in top_market if s.lower() not in alumni_skill_set]
 
-        # Trending = in alumni profiles AND high market demand
-        trending = [s for s, c in alumni_skill_counts.most_common(20)
-                    if s.lower() in market_skill_set]
 
         threshold = max(1, len(self.profiles) * 0.3)
+        trending = [s for s, c in alumni_skill_counts.most_common(20)
+                    if s.lower() in market_skill_set and c >= threshold]
         top_skills = alumni_skill_counts.most_common(15)
 
         self.analysis = {

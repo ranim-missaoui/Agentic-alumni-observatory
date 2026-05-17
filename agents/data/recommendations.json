@@ -18,11 +18,11 @@
       }
     ],
     "missing_skills": [
+      "Java",
+      "Devops",
+      "C++",
       "R",
-      "Nlp",
-      "Go",
-      "Data Science",
-      "Typescript"
+      "Vue.Js"
     ],
     "certifications": [
       "Google ML Certificate",
@@ -57,17 +57,17 @@
       }
     ],
     "missing_skills": [
-      "Go",
-      "Data Science",
-      "Git",
-      "Jupyter",
-      "React"
+      "Java",
+      "Vue.Js",
+      "Cloud Computing",
+      "Azure",
+      "JavaScript"
     ],
     "certifications": [
       "DeepLearning.AI Specialization",
       "Fast.ai Practical DL",
-      "IBM Data Science",
-      "Google Data Analytics"
+      "AWS Solutions Architect",
+      "Google Cloud ACE"
     ],
     "internships": [
       "General Software Engineering Intern"
@@ -94,22 +94,22 @@
       }
     ],
     "missing_skills": [
-      "Data Science",
-      "Go",
+      "Python",
+      "R",
+      "Cloud Computing",
       "Git",
-      "Jupyter",
       "React"
     ],
     "certifications": [
-      "Meta Frontend Developer",
-      "freeCodeCamp Full Stack",
       "Docker Certified Associate",
-      "CKA (Kubernetes)"
+      "CKA (Kubernetes)",
+      "AWS DevOps Engineer",
+      "Meta Frontend Developer"
     ],
     "internships": [
-      "Frontend Intern",
-      "Full Stack Intern",
-      "UX/UI Intern"
+      "Cloud Intern",
+      "Platform Engineering Intern",
+      "Frontend Intern"
     ],
     "similar_alumni_count": 49,
     "score": 0.58

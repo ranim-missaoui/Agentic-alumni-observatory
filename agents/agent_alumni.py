@@ -50,7 +50,11 @@ class AgentAlumni(mesa.Agent):
             "current_job_title": r.get("current_job_title", ""),
             "current_company":  r.get("current_company", ""),
             "location":         r.get("location", ""),
-            "skills":           r.get("skills", "").split(", ") if isinstance(r.get("skills"), str) else [],
+            "skills":           (
+                [s.strip() for s in r["skills"].split(",") if s.strip()]
+                if isinstance(r.get("skills"), str)
+                else (r.get("skills") or [])
+            ),
             "total_positions":  r.get("total_positions", 0),
             "years_experience": years_since_grad,
             "seniority_level":  _infer_seniority(r.get("current_job_title", "")),

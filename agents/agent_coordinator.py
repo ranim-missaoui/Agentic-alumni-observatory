@@ -271,6 +271,7 @@ if __name__ == "__main__":
     print(f"🌐 Open: {url}")
     print("✅ Press Ctrl+C to stop.\n")
     try:
+    
         while True:
             time.sleep(1)
     except KeyboardInterrupt:

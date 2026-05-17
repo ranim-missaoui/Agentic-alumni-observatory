@@ -3,63 +3,63 @@
   "top_skills": [
     {
       "skill": "Java",
-      "count": 24
-    },
-    {
-      "skill": "JavaScript",
-      "count": 21
+      "count": 43
     },
     {
       "skill": "R",
-      "count": 21
+      "count": 38
     },
     {
       "skill": "Typescript",
-      "count": 21
+      "count": 38
+    },
+    {
+      "skill": "JavaScript",
+      "count": 37
     },
     {
       "skill": "Python",
-      "count": 20
+      "count": 35
     },
     {
       "skill": "Jupyter",
-      "count": 7
+      "count": 13
     },
     {
       "skill": "Devops",
-      "count": 6
-    },
-    {
-      "skill": "C++",
-      "count": 4
+      "count": 12
     },
     {
       "skill": "Rust",
-      "count": 4
+      "count": 8
+    },
+    {
+      "skill": "C++",
+      "count": 7
     },
     {
       "skill": "Go",
-      "count": 2
+      "count": 5
     },
     {
       "skill": "Angular",
-      "count": 1
+      "count": 2
     },
     {
       "skill": "Spring Boot",
-      "count": 1
+      "count": 2
     },
     {
       "skill": "Cloud Computing",
-      "count": 1
+      "count": 2
     },
     {
       "skill": "Data Engineering",
-      "count": 1
+      "count": 2
     },
     {
-      "skill": "Vue.Js",
-      "count": 1
+      "skill": "Azure",
+      "count": 2
     }
   ],
   "trending_skills": [
@@ -79,26 +79,26 @@
   ],
   "market_gaps": [],
   "skill_frequency": {
-    "JavaScript": 21,
-    "Angular": 1,
-    "Devops": 6,
-    "Java": 24,
-    "Jupyter": 7,
-    "R": 21,
-    "Spring Boot": 1,
-    "Cloud Computing": 1,
-    "Data Engineering": 1,
-    "Python": 20,
-    "Typescript": 21,
+    "JavaScript": 37,
+    "Angular": 2,
+    "Devops": 12,
+    "Java": 43,
+    "Jupyter": 13,
+    "R": 38,
+    "Spring Boot": 2,
+    "Cloud Computing": 2,
+    "Data Engineering": 2,
+    "Python": 35,
+    "Typescript": 38,
     "Vue.Js": 1,
     "React": 1,
-    "C++": 4,
-    "Azure": 1,
-    "Rust": 4,
-    "Go": 2,
-    "Data Science": 1,
-    "Nlp": 1,
-    "Git": 1
+    "C++": 7,
+    "Azure": 2,
+    "Rust": 8,
+    "Go": 5,
+    "Data Science": 2,
+    "Nlp": 2,
+    "Git": 2
   },
   "market_demand": {
     "Go": 20

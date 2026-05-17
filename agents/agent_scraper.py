@@ -7,7 +7,6 @@ Real data collection strategy:
   3. Job market scraping (Wuzzuf) → real skill demand data
   4. CSV fallback → always available as seed data
 
-No LinkedIn credentials needed. No Selenium. No CAPTCHA.
 """
 import csv
 import json
@@ -28,7 +27,9 @@ log = logging.getLogger("AgentScraper")
 # ═══════════════════════════════════════════════════════════════
 # CONFIG
 # ═══════════════════════════════════════════════════════════════
-DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data")
+_HERE = os.path.dirname(os.path.abspath(__file__))
+DATA_DIR = os.path.join(_HERE, "data") if os.path.isdir(os.path.join(_HERE, "data")) \
+    else os.path.join(os.path.dirname(_HERE), "data")
 
 GITHUB_SEARCH_QUERIES = [
     "location%3ATunisia+type%3Auser",
@@ -156,7 +157,10 @@ def _infer_job_title(bio: str) -> str:
 
 def _fake_email(full_name: str, username: str) -> str:
     """Generate a plausible (fake) email for display purposes."""
-    clean = re.sub(r"[^a-z0-9]", ".", full_name.lower()).strip(".")
+    base = full_name.strip() if full_name.strip() else username
+    clean = re.sub(r"[^a-z0-9]", ".", base.lower()).strip(".")
+    if not clean:
+        clean = username.lower()
     domain = random.choice(EMAIL_DOMAINS)
     return f"{clean}@{domain}"
 
@@ -436,7 +440,10 @@ class AgentScraper(mesa.Agent):
 
         # Normalise merged_skills field
         csv_skills = [s.strip() for s in enriched.get("skills", "").split(",") if s.strip()]
-        enriched["merged_skills"] = list(dict.fromkeys(csv_skills + enriched.get("merged_skills", [])))
+        existing = enriched.get("merged_skills") or []
+        if isinstance(existing, str):
+            existing = [s.strip() for s in existing.split(",") if s.strip()]
+        enriched["merged_skills"] = list(dict.fromkeys(csv_skills + existing))
         enriched.setdefault("source", "csv")
         enriched["scraped_at"] = datetime.utcnow().isoformat()
 

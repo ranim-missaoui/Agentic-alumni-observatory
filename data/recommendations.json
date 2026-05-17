@@ -6,23 +6,23 @@
     "suggested_careers": [
       {
         "title": "Full Stack Developer",
-        "alumni_count": 3
+        "alumni_count": 6
       },
       {
         "title": "Software Engineer",
-        "alumni_count": 2
+        "alumni_count": 4
       },
       {
-        "title": "Research Scientist",
-        "alumni_count": 1
+        "title": "DevOps Engineer",
+        "alumni_count": 2
       }
     ],
     "missing_skills": [
-      "Nlp",
-      "Azure",
-      "Rust",
+      "JavaScript",
       "Java",
-      "Jupyter"
+      "Go",
+      "Rust",
+      "Vue.Js"
     ],
     "certifications": [
       "Google ML Certificate",
@@ -35,8 +35,8 @@
       "Data Science Intern",
       "ML Engineering Intern"
     ],
-    "similar_alumni_count": 22,
-    "score": 0.47
+    "similar_alumni_count": 38,
+    "score": 0.45
   },
   {
     "student_id": 2,
@@ -45,35 +45,35 @@
     "suggested_careers": [
       {
         "title": "Full Stack Developer",
-        "alumni_count": 7
+        "alumni_count": 13
       },
       {
         "title": "Software Engineer",
-        "alumni_count": 5
+        "alumni_count": 10
       },
       {
         "title": "Data Engineer",
-        "alumni_count": 1
+        "alumni_count": 2
       }
     ],
     "missing_skills": [
-      "Azure",
-      "Typescript",
-      "Data Science",
-      "Git",
-      "Cloud Computing"
+      "Go",
+      "Java",
+      "Cloud Computing",
+      "Data Engineering",
+      "Angular"
     ],
     "certifications": [
       "DeepLearning.AI Specialization",
       "Fast.ai Practical DL",
-      "IBM Data Science",
-      "Google Data Analytics"
+      "AWS Solutions Architect",
+      "Google Cloud ACE"
     ],
     "internships": [
       "General Software Engineering Intern"
     ],
-    "similar_alumni_count": 33,
-    "score": 0.7
+    "similar_alumni_count": 59,
+    "score": 0.69
   },
   {
     "student_id": 3,
@@ -82,36 +82,36 @@
     "suggested_careers": [
       {
         "title": "Full Stack Developer",
-        "alumni_count": 6
+        "alumni_count": 11
       },
       {
         "title": "Software Engineer",
-        "alumni_count": 4
+        "alumni_count": 8
       },
       {
         "title": "Data Engineer",
-        "alumni_count": 1
+        "alumni_count": 2
       }
     ],
     "missing_skills": [
-      "Python",
-      "Typescript",
-      "Data Science",
-      "Git",
-      "Cloud Computing"
+      "Go",
+      "Cloud Computing",
+      "Angular",
+      "Data Engineering",
+      "Rust"
     ],
     "certifications": [
-      "Meta Frontend Developer",
-      "freeCodeCamp Full Stack",
       "Docker Certified Associate",
-      "CKA (Kubernetes)"
+      "CKA (Kubernetes)",
+      "AWS DevOps Engineer",
+      "Meta Frontend Developer"
     ],
     "internships": [
-      "Frontend Intern",
-      "Full Stack Intern",
-      "UX/UI Intern"
+      "Cloud Intern",
+      "Platform Engineering Intern",
+      "Frontend Intern"
     ],
-    "similar_alumni_count": 28,
-    "score": 0.6
+    "similar_alumni_count": 49,
+    "score": 0.58
   }
 ]

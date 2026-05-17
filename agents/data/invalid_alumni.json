@@ -20,7 +20,7 @@
       "graduation_year": 2024,
       "degree": "BSc Mathematics & CS",
       "email": "@outlook.com",
-      "scraped_at": "2026-05-04T22:34:20.464524"
+      "scraped_at": "2026-05-05T09:54:53.615547"
     },
     "is_valid": false,
     "errors": [
@@ -31,7 +31,7 @@
       "No current job title found",
       "No current company found"
     ],
-    "validated_at": "2026-05-04T22:34:20.468088"
+    "validated_at": "2026-05-05T09:54:53.624061"
   },
   {
     "record": {
@@ -54,7 +54,7 @@
       "graduation_year": 2022,
       "degree": "BSc Computer Science",
       "email": "@gmail.com",
-      "scraped_at": "2026-05-04T22:34:20.464816"
+      "scraped_at": "2026-05-05T09:54:53.616996"
     },
     "is_valid": false,
     "errors": [
@@ -64,6 +64,6 @@
       "Email format suspicious: '@gmail.com'",
       "No current company found"
     ],
-    "validated_at": "2026-05-04T22:34:20.468301"
+    "validated_at": "2026-05-05T09:54:53.624651"
   }
 ]
