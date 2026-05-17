@@ -28,20 +28,14 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-# ── Design System ─────────────────────────────────────────────
 st.markdown("""
 <style>
   @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
 
-  /* ── Base reset ── */
-  html, body, [class*="css"] {
-    font-family: 'DM Sans', sans-serif;
-  }
-
+  html, body, [class*="css"] { font-family: 'DM Sans', sans-serif; }
   .main { background: #0a0a0f; }
   .block-container { padding: 2rem 2.5rem 4rem; max-width: 1400px; }
 
-  /* ── Sidebar ── */
   section[data-testid="stSidebar"] {
     background: #0e0e16 !important;
     border-right: 1px solid #1e1e2e;
@@ -57,7 +51,6 @@ st.markdown("""
   }
   section[data-testid="stSidebar"] .stRadio label:hover { color: #e8d5b7 !important; }
 
-  /* ── Page title ── */
   .page-header {
     display: flex;
     align-items: baseline;
@@ -84,7 +77,6 @@ st.markdown("""
     font-weight: 500;
   }
 
-  /* ── KPI cards ── */
   .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin-bottom: 3rem; }
   .kpi-card {
     background: #0e0e16;
@@ -127,7 +119,6 @@ st.markdown("""
     opacity: 0.2;
   }
 
-  /* ── Section labels ── */
   .section-label {
     font-size: 0.7rem;
     letter-spacing: 0.18em;
@@ -146,15 +137,6 @@ st.markdown("""
     background: #1e1e2e;
   }
 
-  /* ── Chart containers ── */
-  .chart-box {
-    background: #0e0e16;
-    border: 1px solid #1e1e2e;
-    padding: 1.5rem;
-    margin-bottom: 1.5rem;
-  }
-
-  /* ── Skill badges ── */
   .badge-wrap { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.5rem; }
   .badge {
     display: inline-block;
@@ -172,10 +154,8 @@ st.markdown("""
   .badge-amber   { background: #2a1e0a; color: #c8a96e; border-color: #4a3a1a; }
   .badge-red     { background: #2a0e14; color: #e87898; border-color: #5e1e2e; }
 
-  /* ── Alumni table rows ── */
   .stDataFrame { border: 1px solid #1e1e2e !important; }
 
-  /* ── Alumni detail card ── */
   .detail-card {
     background: #0e0e16;
     border: 1px solid #1e1e2e;
@@ -198,7 +178,6 @@ st.markdown("""
     font-weight: 400;
   }
 
-  /* ── Recommendation card ── */
   .rec-card {
     background: #0e0e16;
     border: 1px solid #1e1e2e;
@@ -227,7 +206,6 @@ st.markdown("""
     padding: 0.2rem 0.6rem;
   }
 
-  /* ── Gap bar ── */
   .gap-item {
     display: flex;
     align-items: center;
@@ -246,10 +224,8 @@ st.markdown("""
   .gap-bar-fill { height: 100%; background: linear-gradient(90deg, #8e2e4e, #e87898); border-radius: 2px; }
   .gap-count { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: #5e5e7e; width: 30px; text-align: right; }
 
-  /* ── Divider ── */
   hr { border-color: #1e1e2e !important; }
 
-  /* ── Streamlit element resets ── */
   .stTabs [data-baseweb="tab-list"] { background: transparent; gap: 0; border-bottom: 1px solid #1e1e2e; }
   .stTabs [data-baseweb="tab"] {
     background: transparent;
@@ -299,8 +275,6 @@ st.markdown("""
   h1, h2, h3 { color: #f0ebe0; }
   .stExpander { background: #0e0e16 !important; border: 1px solid #1e1e2e !important; border-radius: 2px !important; }
   [data-testid="stExpander"] summary { color: #c8c8d8 !important; font-family: 'DM Sans', sans-serif !important; }
-
-  /* ── Scrollbar ── */
   ::-webkit-scrollbar { width: 6px; }
   ::-webkit-scrollbar-track { background: #0a0a0f; }
   ::-webkit-scrollbar-thumb { background: #2e2e4e; border-radius: 3px; }
@@ -309,23 +283,27 @@ st.markdown("""
 
 
 # ── Plot theme ─────────────────────────────────────────────────
-PLOT_LAYOUT = dict(
+# PLOT_BASE never contains xaxis/yaxis/margin duplicates.
+# Always use update_xaxes() / update_yaxes() separately.
+PLOT_BASE = dict(
     plot_bgcolor="#0e0e16",
     paper_bgcolor="#0e0e16",
     font=dict(family="DM Sans, sans-serif", color="#6e6e8e", size=11),
     margin=dict(l=10, r=10, t=30, b=10),
-    xaxis=dict(gridcolor="#1e1e2e", linecolor="#1e1e2e", tickcolor="#1e1e2e"),
-    yaxis=dict(gridcolor="#1e1e2e", linecolor="#1e1e2e", tickcolor="#1e1e2e"),
 )
-
 AMBER_SCALE = [
     [0.0, "#1e1408"], [0.3, "#4a3a1a"],
     [0.6, "#8a6a3e"], [1.0, "#c8a96e"],
 ]
+AXIS_STYLE = dict(gridcolor="#1e1e2e", linecolor="#1e1e2e", tickcolor="#1e1e2e")
+MONO_TICK  = dict(family="JetBrains Mono", size=10, color="#6e6e8e")
 
 
 def _plot(fig):
-    fig.update_layout(**PLOT_LAYOUT)
+    """Apply base theme + axis style then render."""
+    fig.update_layout(**PLOT_BASE)
+    fig.update_xaxes(**AXIS_STYLE)
+    fig.update_yaxes(**AXIS_STYLE)
     st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
 
 
@@ -360,11 +338,9 @@ def _run_pipeline():
 
 
 def _header(title, sub=""):
+    sub_html = f'<span class="subtitle">{sub}</span>' if sub else ""
     st.markdown(
-        f'<div class="page-header">'
-        f'<h1>{title}</h1>'
-        f'{"<span class='subtitle'>" + sub + "</span>" if sub else ""}'
-        f'</div>',
+        f'<div class="page-header"><h1>{title}</h1>{sub_html}</div>',
         unsafe_allow_html=True,
     )
 
@@ -393,10 +369,9 @@ with st.sidebar:
     </div>
     """, unsafe_allow_html=True)
     st.divider()
-
     page = st.radio(
         "",
-        ["📊  Dashboard", "👥  Alumni", "📈  Analysis", "🎯  Recommendations"],
+        ["📊  Dashboard", "👥  Alumni", "📈  Analysis", "🎯  Recommendations", "🙋  My Profile"],
         label_visibility="collapsed",
     )
     st.divider()
@@ -426,52 +401,33 @@ if page == "📊  Dashboard":
 
     st.markdown(
         f"""<div class="kpi-grid">
-          <div class="kpi-card">
-            <div class="kpi-icon">🎓</div>
-            <div class="kpi-val">{total_alumni}</div>
-            <div class="kpi-lbl">Alumni Tracked</div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-icon">⚡</div>
-            <div class="kpi-val">{total_skills}</div>
-            <div class="kpi-lbl">Skills Catalogued</div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-icon">💼</div>
-            <div class="kpi-val">{total_positions}</div>
-            <div class="kpi-lbl">Career Positions</div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-icon">🎯</div>
-            <div class="kpi-val">{total_recs}</div>
-            <div class="kpi-lbl">Recommendations</div>
-          </div>
+          <div class="kpi-card"><div class="kpi-icon">🎓</div>
+            <div class="kpi-val">{total_alumni}</div><div class="kpi-lbl">Alumni Tracked</div></div>
+          <div class="kpi-card"><div class="kpi-icon">⚡</div>
+            <div class="kpi-val">{total_skills}</div><div class="kpi-lbl">Skills Catalogued</div></div>
+          <div class="kpi-card"><div class="kpi-icon">💼</div>
+            <div class="kpi-val">{total_positions}</div><div class="kpi-lbl">Career Positions</div></div>
+          <div class="kpi-card"><div class="kpi-icon">🎯</div>
+            <div class="kpi-val">{total_recs}</div><div class="kpi-lbl">Recommendations</div></div>
         </div>""",
         unsafe_allow_html=True,
     )
 
     skill_analysis = _load("skill_analysis.json")
     trajectory = _load("trajectory.json")
-
     col_l, col_r = st.columns([3, 2], gap="large")
 
     with col_l:
         _section("Top Skills by Alumni Count")
         if skill_analysis and skill_analysis.get("top_skills"):
             df = pd.DataFrame(skill_analysis["top_skills"][:12])
-            fig = px.bar(
-                df, x="count", y="skill", orientation="h",
-                color="count", color_continuous_scale=AMBER_SCALE,
-                height=380,
-            )
+            fig = px.bar(df, x="count", y="skill", orientation="h",
+                         color="count", color_continuous_scale=AMBER_SCALE, height=380)
             fig.update_traces(marker_line_width=0)
-            fig.update_layout(
-                **PLOT_LAYOUT,
-                showlegend=False, coloraxis_showscale=False,
-                yaxis=dict(gridcolor="#1e1e2e", linecolor="#0e0e16", tickcolor="#0e0e16", tickfont=dict(family="JetBrains Mono", size=10, color="#6e6e8e")),
-                xaxis=dict(gridcolor="#1e1e2e", linecolor="#1e1e2e", tickfont=dict(size=10)),
-            )
-            _plot(fig)
+            fig.update_layout(**PLOT_BASE, showlegend=False, coloraxis_showscale=False)
+            fig.update_xaxes(**AXIS_STYLE)
+            fig.update_yaxes(**AXIS_STYLE, tickfont=MONO_TICK)
+            st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
         else:
             st.info("Run the pipeline to generate data.")
 
@@ -479,45 +435,35 @@ if page == "📊  Dashboard":
         _section("Sector Distribution")
         if trajectory and trajectory.get("sector_distribution"):
             sectors = trajectory["sector_distribution"]
-            fig = px.pie(
-                values=list(sectors.values()),
-                names=list(sectors.keys()),
-                color_discrete_sequence=["#c8a96e", "#8a6a3e", "#4a3a1a", "#e8c98e", "#6a5a2e"],
-                hole=0.55,
-                height=200,
-            )
+            fig = px.pie(values=list(sectors.values()), names=list(sectors.keys()),
+                         color_discrete_sequence=["#c8a96e","#8a6a3e","#4a3a1a","#e8c98e","#6a5a2e"],
+                         hole=0.55, height=200)
             fig.update_traces(textfont=dict(family="DM Sans", size=10), textinfo="label+percent")
-            fig.update_layout(**PLOT_LAYOUT, showlegend=False, margin=dict(l=0, r=0, t=10, b=0))
-            _plot(fig)
+            fig.update_layout(**PLOT_BASE, showlegend=False)
+            st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
         else:
             st.info("Run pipeline.")
 
         _section("Experience Buckets")
         if trajectory and trajectory.get("experience_buckets"):
             eb = trajectory["experience_buckets"]
-            fig = px.pie(
-                values=list(eb.values()),
-                names=list(eb.keys()),
-                hole=0.55,
-                color_discrete_sequence=["#c8a96e", "#8a6a3e", "#4a3a1a"],
-                height=180,
-            )
+            fig = px.pie(values=list(eb.values()), names=list(eb.keys()),
+                         hole=0.55, color_discrete_sequence=["#c8a96e","#8a6a3e","#4a3a1a"],
+                         height=180)
             fig.update_traces(textfont=dict(family="DM Sans", size=10), textinfo="label+percent")
-            fig.update_layout(**PLOT_LAYOUT, showlegend=False, margin=dict(l=0, r=0, t=10, b=0))
-            _plot(fig)
+            fig.update_layout(**PLOT_BASE, showlegend=False)
+            st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
 
     if trajectory and trajectory.get("seniority_distribution"):
         _section("Seniority Distribution")
         sd = trajectory["seniority_distribution"]
-        fig = px.bar(
-            x=list(sd.keys()), y=list(sd.values()),
-            color=list(sd.values()), color_continuous_scale=AMBER_SCALE,
-            height=220,
-        )
+        fig = px.bar(x=list(sd.keys()), y=list(sd.values()),
+                     color=list(sd.values()), color_continuous_scale=AMBER_SCALE, height=220)
         fig.update_traces(marker_line_width=0)
-        fig.update_layout(**PLOT_LAYOUT, coloraxis_showscale=False,
-                          xaxis=dict(tickfont=dict(family="JetBrains Mono", size=10, color="#6e6e8e")))
-        _plot(fig)
+        fig.update_layout(**PLOT_BASE, coloraxis_showscale=False)
+        fig.update_xaxes(**AXIS_STYLE, tickfont=MONO_TICK)
+        fig.update_yaxes(**AXIS_STYLE)
+        st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
 
 
 # ══════════════════════════════════════════════════════════════
@@ -531,7 +477,8 @@ elif page == "👥  Alumni":
         st.error("Database not initialised — run the pipeline first.")
         st.stop()
 
-    search = st.text_input("", placeholder="Search by name, company, or degree…", label_visibility="collapsed")
+    search = st.text_input("", placeholder="Search by name, company, or degree…",
+                           label_visibility="collapsed")
 
     if search:
         rows = conn.execute(
@@ -574,18 +521,20 @@ elif page == "👥  Alumni":
     ]
     df.columns = ["Name", "Degree", "Year", "Role", "Company", "Location"]
     df = df.fillna("—")
-    st.dataframe(
-        df, use_container_width=True, hide_index=True,
-        column_config={
-            "Year": st.column_config.NumberColumn(format="%d"),
-        }
-    )
+    df["Year"] = df["Year"].astype(str)
+    st.dataframe(df, use_container_width=True, hide_index=True)
 
     st.divider()
     _section("Individual Profile")
-    names = [a["full_name"] for a in alumni_list]
+    names = [a["full_name"] for a in alumni_list if a.get("full_name")]
+    if not names:
+        st.info("No named alumni to display.")
+        st.stop()
+
     selected = st.selectbox("", names, label_visibility="collapsed")
-    alumni = next(a for a in alumni_list if a["full_name"] == selected)
+    alumni = next((a for a in alumni_list if a["full_name"] == selected), None)
+    if not alumni:
+        st.stop()
 
     col_a, col_b = st.columns(2, gap="large")
     with col_a:
@@ -616,7 +565,7 @@ elif page == "👥  Alumni":
         )
 
     with col_b:
-        skills_raw = alumni.get("skills", "")
+        skills_raw = alumni.get("skills") or ""
         if skills_raw:
             st.markdown(
                 '<div style="font-size:0.68rem;letter-spacing:0.16em;text-transform:uppercase;'
@@ -626,32 +575,32 @@ elif page == "👥  Alumni":
             _badges(skills_raw.split(","), "badge-blue")
 
         conn2 = _db()
-        career = conn2.execute(
-            "SELECT * FROM CareerPaths WHERE alumni_id=? ORDER BY is_current DESC",
-            (alumni["alumni_id"],),
-        ).fetchall()
-        conn2.close()
-
-        if career:
-            st.markdown(
-                '<div style="font-size:0.68rem;letter-spacing:0.16em;text-transform:uppercase;'
-                'color:#5e5e7e;font-weight:600;margin:1.2rem 0 0.8rem;">Career Path</div>',
-                unsafe_allow_html=True,
-            )
-            for i, c in enumerate(career):
-                c = dict(c)
-                marker = "◆" if c.get("is_current") else "◇"
-                color = "#c8a96e" if c.get("is_current") else "#3e3e5e"
+        if conn2:
+            career = conn2.execute(
+                "SELECT * FROM CareerPaths WHERE alumni_id=? ORDER BY is_current DESC",
+                (alumni["alumni_id"],),
+            ).fetchall()
+            conn2.close()
+            if career:
                 st.markdown(
-                    f'<div style="display:flex;gap:0.8rem;align-items:flex-start;'
-                    f'padding:0.6rem 0;border-bottom:1px solid #14141e;">'
-                    f'<span style="color:{color};font-size:0.7rem;margin-top:0.2rem;">{marker}</span>'
-                    f'<div>'
-                    f'<div style="font-size:0.9rem;color:#c8c8d8;font-weight:500;">{c.get("job_title","—")}</div>'
-                    f'<div style="font-size:0.75rem;color:#5e5e7e;margin-top:0.1rem;">{c.get("company","—")}</div>'
-                    f'</div></div>',
+                    '<div style="font-size:0.68rem;letter-spacing:0.16em;text-transform:uppercase;'
+                    'color:#5e5e7e;font-weight:600;margin:1.2rem 0 0.8rem;">Career Path</div>',
                     unsafe_allow_html=True,
                 )
+                for c in career:
+                    c = dict(c)
+                    marker = "◆" if c.get("is_current") else "◇"
+                    color  = "#c8a96e" if c.get("is_current") else "#3e3e5e"
+                    st.markdown(
+                        f'<div style="display:flex;gap:0.8rem;align-items:flex-start;'
+                        f'padding:0.6rem 0;border-bottom:1px solid #14141e;">'
+                        f'<span style="color:{color};font-size:0.7rem;margin-top:0.2rem;">{marker}</span>'
+                        f'<div>'
+                        f'<div style="font-size:0.9rem;color:#c8c8d8;font-weight:500;">{c.get("job_title") or "—"}</div>'
+                        f'<div style="font-size:0.75rem;color:#5e5e7e;margin-top:0.1rem;">{c.get("company") or "—"}</div>'
+                        f'</div></div>',
+                        unsafe_allow_html=True,
+                    )
 
 
 # ══════════════════════════════════════════════════════════════
@@ -675,24 +624,19 @@ elif page == "📈  Analysis":
             _section("Alumni Skill Frequency")
             if skill_analysis.get("top_skills"):
                 df = pd.DataFrame(skill_analysis["top_skills"])
-                fig = px.bar(
-                    df, x="skill", y="count",
-                    color="count", color_continuous_scale=AMBER_SCALE,
-                    height=320,
-                )
+                fig = px.bar(df, x="skill", y="count",
+                             color="count", color_continuous_scale=AMBER_SCALE, height=320)
                 fig.update_traces(marker_line_width=0)
-                fig.update_layout(
-                    **PLOT_LAYOUT, coloraxis_showscale=False,
-                    xaxis=dict(tickangle=-35, tickfont=dict(family="JetBrains Mono", size=9, color="#6e6e8e")),
-                )
-                _plot(fig)
+                fig.update_layout(**PLOT_BASE, coloraxis_showscale=False)
+                fig.update_xaxes(**AXIS_STYLE, tickangle=-35, tickfont=MONO_TICK)
+                fig.update_yaxes(**AXIS_STYLE)
+                st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
 
         with col2:
             _section("Trending Skills")
             trending = skill_analysis.get("trending_skills", [])
             if trending:
                 _badges(trending, "badge-amber")
-
             st.markdown("<br>", unsafe_allow_html=True)
             _section("Present in Market Demand")
             present = skill_analysis.get("market_demanded_present", [])
@@ -701,7 +645,6 @@ elif page == "📈  Analysis":
 
     with tab2:
         _section("High-Demand Skills Missing From Alumni Profiles")
-
         gaps = skill_analysis.get("market_gaps", [])
         market_demand = skill_analysis.get("market_demand", {})
 
@@ -739,16 +682,13 @@ elif page == "📈  Analysis":
             locs = trajectory.get("top_locations", [])
             if locs:
                 loc_df = pd.DataFrame(locs, columns=["Location", "Count"])
-                fig = px.bar(
-                    loc_df, x="Count", y="Location", orientation="h",
-                    color="Count", color_continuous_scale=AMBER_SCALE, height=280,
-                )
+                fig = px.bar(loc_df, x="Count", y="Location", orientation="h",
+                             color="Count", color_continuous_scale=AMBER_SCALE, height=280)
                 fig.update_traces(marker_line_width=0)
-                fig.update_layout(
-                    **PLOT_LAYOUT, coloraxis_showscale=False,
-                    yaxis=dict(tickfont=dict(family="JetBrains Mono", size=10, color="#6e6e8e")),
-                )
-                _plot(fig)
+                fig.update_layout(**PLOT_BASE, coloraxis_showscale=False)
+                fig.update_xaxes(**AXIS_STYLE)
+                fig.update_yaxes(**AXIS_STYLE, tickfont=MONO_TICK)
+                st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
 
         with col2:
             _section("Common Roles by Degree")
@@ -756,7 +696,7 @@ elif page == "📈  Analysis":
             for degree, jobs in jobs_by_deg.items():
                 with st.expander(degree):
                     for j in jobs:
-                        if j["title"]:
+                        if j.get("title"):
                             st.markdown(
                                 f'<div style="display:flex;justify-content:space-between;'
                                 f'padding:0.3rem 0;border-bottom:1px solid #14141e;">'
@@ -786,14 +726,14 @@ elif page == "🎯  Recommendations":
         for rec in recs:
             score_pct = int(rec["score"] * 100)
             st.markdown(
-                f"""<div class="rec-card">
-                  <div class="rec-header">
-                    <div class="rec-name">{rec['student_name']}</div>
-                    <div class="rec-score">{score_pct}% match</div>
-                  </div>
-                  <div style="font-size:0.68rem;letter-spacing:0.14em;text-transform:uppercase;
-                              color:#5e5e7e;margin-bottom:0.3rem;">{rec['program']}</div>
-                </div>""",
+                f'<div class="rec-card">'
+                f'<div class="rec-header">'
+                f'<div class="rec-name">{rec["student_name"]}</div>'
+                f'<div class="rec-score">{score_pct}% match</div>'
+                f'</div>'
+                f'<div style="font-size:0.68rem;letter-spacing:0.14em;text-transform:uppercase;'
+                f'color:#5e5e7e;margin-bottom:0.3rem;">{rec["program"]}</div>'
+                f'</div>',
                 unsafe_allow_html=True,
             )
 
@@ -813,7 +753,6 @@ elif page == "🎯  Recommendations":
                         f'{career["alumni_count"]} alumni</span></div>',
                         unsafe_allow_html=True,
                     )
-
             with c2:
                 st.markdown(
                     '<div style="font-size:0.68rem;letter-spacing:0.14em;text-transform:uppercase;'
@@ -821,7 +760,6 @@ elif page == "🎯  Recommendations":
                     unsafe_allow_html=True,
                 )
                 _badges(rec.get("certifications", []), "badge-blue")
-
             with c3:
                 st.markdown(
                     '<div style="font-size:0.68rem;letter-spacing:0.14em;text-transform:uppercase;'
@@ -844,21 +782,15 @@ elif page == "🎯  Recommendations":
         fig = go.Figure(go.Bar(
             x=[r["student_name"] for r in recs],
             y=[r["score"] for r in recs],
-            marker=dict(
-                color=[r["score"] for r in recs],
-                colorscale=AMBER_SCALE,
-                line=dict(width=0),
-            ),
+            marker=dict(color=[r["score"] for r in recs], colorscale=AMBER_SCALE, line=dict(width=0)),
             text=[f"{int(r['score']*100)}%" for r in recs],
             textposition="outside",
             textfont=dict(family="JetBrains Mono", size=11, color="#c8a96e"),
         ))
-        fig.update_layout(
-            **PLOT_LAYOUT,
-            yaxis_range=[0, 1.15],
-            xaxis=dict(tickfont=dict(family="DM Sans", size=11, color="#9898b8")),
-        )
-        _plot(fig)
+        fig.update_layout(**PLOT_BASE, yaxis_range=[0, 1.15])
+        fig.update_xaxes(**AXIS_STYLE, tickfont=dict(family="DM Sans", size=11, color="#9898b8"))
+        fig.update_yaxes(**AXIS_STYLE)
+        st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
 
     with tab2:
         if not matches:
@@ -877,15 +809,345 @@ elif page == "🎯  Recommendations":
                 display_df["Score"] = display_df["Score"].apply(lambda x: f"{x:.3f}")
                 st.dataframe(display_df, use_container_width=True, hide_index=True)
 
-                fig = px.bar(
-                    match_df, x="alumni_name", y="score",
-                    color="score", color_continuous_scale=AMBER_SCALE,
-                    height=240,
-                )
+                fig = px.bar(match_df, x="alumni_name", y="score",
+                             color="score", color_continuous_scale=AMBER_SCALE, height=240)
                 fig.update_traces(marker_line_width=0)
-                fig.update_layout(
-                    **PLOT_LAYOUT, coloraxis_showscale=False,
-                    xaxis=dict(tickfont=dict(family="DM Sans", size=10, color="#9898b8")),
-                )
-                _plot(fig)
+                fig.update_layout(**PLOT_BASE, coloraxis_showscale=False)
+                fig.update_xaxes(**AXIS_STYLE, tickfont=dict(family="DM Sans", size=10, color="#9898b8"))
+                fig.update_yaxes(**AXIS_STYLE)
+                st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
                 st.markdown("<br>", unsafe_allow_html=True)
+
+# ══════════════════════════════════════════════════════════════
+# PAGE: MY PROFILE  –  Interactive personal recommendation engine
+# ══════════════════════════════════════════════════════════════
+elif page == "🙋  My Profile":
+    _header("My Profile", "Personalised Career Intelligence")
+
+    from collections import Counter as _Counter
+
+    _CERTIFICATIONS = {
+        "Machine Learning":   ["Google ML Certificate", "AWS ML Specialty", "DeepLearning.AI TensorFlow"],
+        "Data Science":       ["IBM Data Science", "Google Data Analytics", "Coursera Data Science"],
+        "Deep Learning":      ["DeepLearning.AI Specialization", "Fast.ai Practical DL"],
+        "Cloud Computing":    ["AWS Solutions Architect", "Google Cloud ACE", "Azure AZ-900"],
+        "DevOps":             ["Docker Certified Associate", "CKA (Kubernetes)", "AWS DevOps Engineer"],
+        "Web Development":    ["Meta Frontend Developer", "freeCodeCamp Full Stack"],
+        "Data Analysis":      ["Google Data Analytics", "Microsoft PL-300 Power BI"],
+        "Project Management": ["PMP", "PRINCE2", "PMI-ACP Agile"],
+        "Blockchain":         ["Certified Blockchain Developer", "Ethereum Developer Certification"],
+        "Cybersecurity":      ["CompTIA Security+", "CEH", "OSCP"],
+        "Mobile":             ["Google Associate Android Developer", "Apple Swift Certification"],
+        "NLP":                ["Hugging Face NLP Course", "DeepLearning.AI NLP Specialization"],
+        "Networks":           ["Cisco CCNA", "CompTIA Network+"],
+    }
+
+    _INTERNSHIPS = {
+        "Machine Learning":  ["AI Research Internship", "Data Science Intern", "ML Engineering Intern"],
+        "Web Development":   ["Frontend Intern", "Full Stack Intern", "UX/UI Intern"],
+        "Data Analysis":     ["Business Intelligence Intern", "Data Analyst Intern"],
+        "DevOps":            ["Cloud Intern", "Platform Engineering Intern"],
+        "Networks":          ["Network Engineering Intern", "Security Intern"],
+        "Blockchain":        ["Web3 Development Intern", "Smart Contract Intern"],
+        "Cybersecurity":     ["Security Operations Intern", "Penetration Testing Intern"],
+        "Mobile":            ["iOS Development Intern", "Android Development Intern"],
+    }
+
+    def _jaccard_score(a: set, b: set) -> float:
+        if not a and not b:
+            return 0.0
+        return len(a & b) / len(a | b)
+
+    def _degree_sim(program: str, degree: str) -> float:
+        sp, ad = program.lower(), (degree or "").lower()
+        for f in ["computer science", "data science", "software", "ai", "network",
+                  "information systems", "mathematics", "electrical"]:
+            if f in sp and f in ad:
+                return 1.0
+        return 0.3
+
+    def _get_recs(student: dict, profiles: list) -> dict:
+        s_skills    = {s.strip().lower() for s in student["skills"].split(",") if s.strip()}
+        s_interests = {i.strip().lower() for i in student["interests"].split(",") if i.strip()}
+        prog        = student["program"]
+
+        similar = [
+            p for p in profiles
+            if prog.lower() in (p.get("degree") or "").lower()
+            or bool(s_skills & {sk.lower() for sk in p.get("skills", [])})
+        ]
+
+        jobs = _Counter(
+            p["current_job_title"] for p in similar if p.get("current_job_title")
+        ).most_common(5)
+
+        alumni_pool = set()
+        for p in similar:
+            alumni_pool.update(sk.lower() for sk in p.get("skills", []))
+        missing = [sk for sk in sorted(alumni_pool - s_skills)][:8]
+
+        certs, internships = [], []
+        for token in list(s_interests) + missing:
+            for domain, items in _CERTIFICATIONS.items():
+                if domain.lower() in token or token in domain.lower():
+                    certs.extend(items)
+            for domain, items in _INTERNSHIPS.items():
+                if domain.lower() in token or token in domain.lower():
+                    internships.extend(items)
+        certs       = list(dict.fromkeys(certs))[:6]
+        internships = list(dict.fromkeys(internships))[:4]
+
+        scored = []
+        for alumni in profiles:
+            a_skills = {sk.lower() for sk in alumni.get("skills", [])}
+            score = round(
+                0.5 * _jaccard_score(s_skills, a_skills)
+                + 0.3 * _jaccard_score(s_interests, a_skills)
+                + 0.2 * _degree_sim(prog, alumni.get("degree", "")),
+                3,
+            )
+            scored.append({
+                "name":          alumni.get("full_name", "?"),
+                "job_title":     alumni.get("current_job_title", ""),
+                "company":       alumni.get("current_company", ""),
+                "shared_skills": sorted(s_skills & {sk.lower() for sk in alumni.get("skills", [])}),
+                "score":         score,
+            })
+        top_matches = sorted(scored, key=lambda x: x["score"], reverse=True)[:5]
+        match_score = top_matches[0]["score"] if top_matches else 0.0
+
+        return {
+            "jobs":          jobs,
+            "missing":       missing,
+            "certs":         certs or ["Google IT Support Certificate"],
+            "internships":   internships or ["General Software Engineering Intern"],
+            "similar_count": len(similar),
+            "top_matches":   top_matches,
+            "match_score":   match_score,
+        }
+
+    # ── Load profiles ─────────────────────────────────────────
+    profiles = _load("profiles.json") or []
+    if not profiles:
+        conn = _db()
+        if conn:
+            rows = conn.execute(
+                """SELECT a.alumni_id, a.full_name, a.degree, a.graduation_year,
+                          a.current_job_title, a.current_company, a.location,
+                          GROUP_CONCAT(s.skill_name, ', ') as skills_str
+                   FROM Alumni a
+                   LEFT JOIN AlumniSkills ask ON ask.alumni_id = a.alumni_id
+                   LEFT JOIN Skills s ON s.skill_id = ask.skill_id
+                   GROUP BY a.alumni_id"""
+            ).fetchall()
+            conn.close()
+            for r in rows:
+                d = dict(r)
+                d["skills"] = [sk.strip() for sk in (d.pop("skills_str") or "").split(",") if sk.strip()]
+                profiles.append(d)
+
+    if not profiles:
+        st.warning("No alumni data found. Run the pipeline first, then come back here.")
+        st.stop()
+
+    # ── Intro banner ──────────────────────────────────────────
+    st.markdown("""
+    <div style="background:#0e0e16;border:1px solid #1e1e2e;border-left:3px solid #c8a96e;
+                padding:1.4rem 1.8rem;margin-bottom:2rem;">
+      <div style="font-size:0.7rem;letter-spacing:0.16em;text-transform:uppercase;
+                  color:#c8a96e;font-weight:600;margin-bottom:0.4rem;">Tell us about yourself</div>
+      <div style="font-size:0.85rem;color:#6e6e8e;">
+        Fill in your details below and get personalised career recommendations powered by alumni data.
+      </div>
+    </div>
+    """, unsafe_allow_html=True)
+
+    DEGREE_OPTIONS = [
+        "BSc Computer Science", "BSc Software Engineering", "BSc Information Systems",
+        "BSc Mathematics & CS", "BSc Networks", "BSc Electrical Engineering",
+        "MSc Data Science", "MSc AI", "MSc Computer Science", "Other",
+    ]
+
+    ALL_SKILLS = sorted({
+        "Python", "Java", "JavaScript", "TypeScript", "C++", "Go", "Rust", "R",
+        "React", "Angular", "Vue.js", "Node.js", "Django", "Flask", "Spring Boot",
+        "SQL", "PostgreSQL", "MySQL", "MongoDB", "Redis",
+        "Docker", "Kubernetes", "AWS", "Azure", "GCP", "DevOps", "CI/CD", "Linux", "Git",
+        "Machine Learning", "Deep Learning", "TensorFlow", "PyTorch", "Scikit-learn",
+        "NLP", "Data Science", "Data Engineering", "Data Analysis", "Power BI",
+        "Jupyter", "Pandas", "NumPy", "Apache Spark",
+        "Blockchain", "Web3", "Solidity", "Cybersecurity", "Networking",
+        "Agile", "Project Management",
+    })
+
+    INTEREST_OPTIONS = sorted({
+        "Machine Learning", "Data Science", "Deep Learning", "NLP", "Computer Vision",
+        "Web Development", "Mobile Development", "DevOps", "Cloud Computing",
+        "Cybersecurity", "Blockchain", "Data Engineering", "Data Analysis",
+        "Embedded Systems", "Networks", "AI Research", "Open Source", "Fintech",
+        "Game Development", "AR/VR",
+    })
+
+    col_l, col_r = st.columns([1, 1], gap="large")
+
+    with col_l:
+        _section("Personal Info")
+        name      = st.text_input("Full Name", placeholder="e.g. Sami Kallel", key="u_name")
+        program   = st.selectbox("Degree / Program", DEGREE_OPTIONS, key="u_prog")
+        grad_year = st.number_input("Graduation Year (actual or expected)",
+                                    min_value=2010, max_value=2030, value=2025, step=1, key="u_year")
+        st.text_input("Current / Target Job Title (optional)",
+                      placeholder="e.g. Data Scientist", key="u_job")
+
+    with col_r:
+        _section("Skills & Interests")
+        skills_sel = st.multiselect(
+            "Your Skills", options=ALL_SKILLS,
+            placeholder="Select or type skills…", key="u_skills_multi",
+        )
+        skills_extra = st.text_input(
+            "Additional skills not listed above (comma-separated)",
+            placeholder="e.g. Solidity, Kafka", key="u_skills_extra",
+        )
+        interests_sel = st.multiselect(
+            "Your Interests / Career Goals", options=INTEREST_OPTIONS,
+            placeholder="Select areas you want to grow in…", key="u_interests",
+        )
+
+    all_user_skills = list(skills_sel) + [s.strip() for s in skills_extra.split(",") if s.strip()]
+
+    st.markdown("<br>", unsafe_allow_html=True)
+    run_btn = st.button("✦  Generate My Recommendations", use_container_width=False)
+
+    if run_btn:
+        if not name.strip():
+            st.warning("Please enter your name to continue.")
+            st.stop()
+        if not all_user_skills:
+            st.warning("Please select at least one skill.")
+            st.stop()
+
+        student = {
+            "student_id": 0,
+            "full_name":  name.strip(),
+            "program":    program,
+            "year":       max(0, 2026 - grad_year + 1),
+            "skills":     ", ".join(all_user_skills),
+            "interests":  ", ".join(interests_sel) if interests_sel else ", ".join(all_user_skills[:3]),
+        }
+
+        with st.spinner("Analysing alumni data for you…"):
+            result = _get_recs(student, profiles)
+
+        st.divider()
+
+        # ── Result header ─────────────────────────────────────
+        score_pct = int(result["match_score"] * 100)
+        st.markdown(
+            f"""<div style="background:#0e0e16;border:1px solid #1e1e2e;
+                            border-left:3px solid #c8a96e;padding:1.6rem 1.8rem;margin-bottom:2rem;">
+              <div style="display:flex;align-items:center;justify-content:space-between;">
+                <div>
+                  <div style="font-family:'DM Serif Display',serif;font-size:1.8rem;
+                              color:#f0ebe0;font-style:italic;">{name}</div>
+                  <div style="font-size:0.78rem;color:#5e5e7e;margin-top:0.2rem;
+                              letter-spacing:0.1em;text-transform:uppercase;">{program}</div>
+                </div>
+                <div style="text-align:right;">
+                  <div style="font-family:'JetBrains Mono',monospace;font-size:2rem;
+                              color:#c8a96e;line-height:1;">{score_pct}%</div>
+                  <div style="font-size:0.65rem;color:#5e5e7e;letter-spacing:0.12em;
+                              text-transform:uppercase;">Best Match Score</div>
+                </div>
+              </div>
+              <div style="margin-top:1rem;font-size:0.78rem;color:#6e6e8e;">
+                Analysed against <strong style="color:#c8a96e;">{result['similar_count']}</strong>
+                alumni with a similar background out of {len(profiles)} total.
+              </div>
+            </div>""",
+            unsafe_allow_html=True,
+        )
+
+        # ── Three-column results ──────────────────────────────
+        c1, c2, c3 = st.columns(3, gap="medium")
+
+        with c1:
+            _section("Suggested Career Paths")
+            if result["jobs"]:
+                for title, count in result["jobs"]:
+                    st.markdown(
+                        f'<div style="display:flex;justify-content:space-between;padding:0.45rem 0;'
+                        f'border-bottom:1px solid #14141e;">'
+                        f'<span style="font-size:0.88rem;color:#c8c8d8;">{title}</span>'
+                        f'<span style="font-family:JetBrains Mono,monospace;font-size:0.72rem;'
+                        f'color:#c8a96e;">{count} alumni</span></div>',
+                        unsafe_allow_html=True,
+                    )
+            else:
+                st.markdown('<div style="color:#5e5e7e;font-size:0.85rem;">No data yet.</div>',
+                            unsafe_allow_html=True)
+
+        with c2:
+            _section("Recommended Certifications")
+            _badges(result["certs"], "badge-blue")
+
+        with c3:
+            _section("Internship Opportunities")
+            _badges(result["internships"], "badge-green")
+
+        if result["missing"]:
+            st.markdown("<br>", unsafe_allow_html=True)
+            _section("Skills to Develop")
+            _badges(result["missing"], "badge-amber")
+
+        st.markdown("<br>", unsafe_allow_html=True)
+        _section("Your Current Skills")
+        _badges(all_user_skills, "badge-default")
+
+        # ── Alumni Mentor Matches ─────────────────────────────
+        st.markdown("<br>", unsafe_allow_html=True)
+        _section("Top Alumni Mentor Matches")
+
+        if result["top_matches"]:
+            for m in result["top_matches"]:
+                shared_html = "".join(
+                    f'<span class="badge badge-blue">{s}</span>'
+                    for s in m["shared_skills"]
+                ) if m["shared_skills"] else '<span style="color:#3e3e5e;font-size:0.8rem;">no overlap</span>'
+                score_c = "#c8a96e" if m["score"] >= 0.4 else ("#7eb8e8" if m["score"] >= 0.2 else "#5e5e7e")
+                st.markdown(
+                    f"""<div style="background:#0e0e16;border:1px solid #1e1e2e;
+                                    padding:1.2rem 1.5rem;margin-bottom:0.6rem;">
+                      <div style="display:flex;justify-content:space-between;align-items:flex-start;
+                                  margin-bottom:0.8rem;">
+                        <div>
+                          <div style="font-family:'DM Serif Display',serif;font-size:1.1rem;
+                                      color:#f0ebe0;font-style:italic;">{m['name']}</div>
+                          <div style="font-size:0.78rem;color:#5e5e7e;margin-top:0.15rem;">
+                            {m['job_title'] or '—'} · {m['company'] or '—'}
+                          </div>
+                        </div>
+                        <div style="font-family:'JetBrains Mono',monospace;font-size:0.9rem;
+                                    color:{score_c};background:#14141e;border:1px solid #2e2e4e;
+                                    padding:0.2rem 0.7rem;">{int(m['score']*100)}%</div>
+                      </div>
+                      <div style="font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;
+                                  color:#3e3e5e;margin-bottom:0.4rem;">Shared Skills</div>
+                      <div class="badge-wrap">{shared_html}</div>
+                    </div>""",
+                    unsafe_allow_html=True,
+                )
+
+            st.markdown("<br>", unsafe_allow_html=True)
+            _section("Match Score Comparison")
+            mdf = pd.DataFrame(result["top_matches"])
+            fig = px.bar(mdf, x="name", y="score",
+                         color="score", color_continuous_scale=AMBER_SCALE, height=260,
+                         hover_data={"name": True, "job_title": True, "score": ":.3f"})
+            fig.update_traces(marker_line_width=0)
+            fig.update_layout(**PLOT_BASE, coloraxis_showscale=False)
+            fig.update_xaxes(**AXIS_STYLE, tickfont=dict(family="DM Sans", size=11, color="#9898b8"))
+            fig.update_yaxes(**AXIS_STYLE, range=[0, 1])
+            st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
+        else:
+            st.info("No alumni matches found. Try different skills or run the pipeline first.")
